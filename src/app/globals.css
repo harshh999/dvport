@@ -1,26 +1,156 @@
 @import "tailwindcss";
 
+@theme {
+  --font-sans: var(--font-manrope), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-serif: var(--font-cormorant), "Times New Roman", Georgia, serif;
+  
+  --color-ivory: #FBFBFA;
+  --color-ivory-pure: #FFFFFF;
+  --color-ivory-warm: #F5F3EC;
+  --color-stone: #ECE9E1;
+  --color-stone-muted: #DDD8CE;
+  --color-stone-dark: #B8B2A6;
+  
+  --color-ink: #141413;
+  --color-ink-subtle: #242320;
+  --color-charcoal: #3A3935;
+  --color-muted: #686660;
+  --color-muted-light: #8E8B83;
+  
+  --color-border: #E5E1D7;
+  --color-border-light: #EFECE6;
+  --color-border-dark: #2C2B27;
+  --color-accent: #857B6E;
+  --color-accent-sand: #C9BEAC;
+}
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --bg-primary: #FBFBFA;
+  --text-primary: #141413;
+  --text-muted: #686660;
+  --border-subtle: #E5E1D7;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  background-color: #FBFBFA;
+  color: #141413;
+  font-family: var(--font-manrope), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: #FBFBFA;
+  color: #141413;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* Editorial selection color */
+::selection {
+  background-color: #141413;
+  color: #FBFBFA;
+}
+
+/* Subtle architectural grid guidelines */
+.architectural-grid {
+  background-size: 64px 64px;
+  background-image: 
+    linear-gradient(to right, rgba(229, 225, 215, 0.4) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(229, 225, 215, 0.4) 1px, transparent 1px);
+}
+
+/* Architectural blueprint paper texture subtle effect */
+.blueprint-dot-grid {
+  background-image: radial-gradient(rgba(20, 20, 19, 0.12) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+/* Restrained Glassmorphism */
+.glass-nav {
+  background: rgba(251, 251, 250, 0.82);
+  backdrop-filter: blur(16px) saturate(160%);
+  -webkit-backdrop-filter: blur(16px) saturate(160%);
+  border: 1px solid rgba(229, 225, 215, 0.8);
+}
+
+.glass-nav-scrolled {
+  background: rgba(251, 251, 250, 0.92);
+  backdrop-filter: blur(20px) saturate(180%);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  border: 1px solid rgba(229, 225, 215, 0.9);
+  box-shadow: 0 10px 30px -10px rgba(20, 20, 19, 0.05);
+}
+
+.glass-pill {
+  background: rgba(245, 243, 236, 0.75);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(229, 225, 215, 0.7);
+}
+
+.glass-card-dark {
+  background: rgba(20, 20, 19, 0.94);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(60, 58, 54, 0.6);
+}
+
+/* Smooth Lenis custom scroll settings */
+html.lenis, html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+.lenis.lenis-scrolling iframe {
+  pointer-events: none;
+}
+
+/* Custom minimal scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FBFBFA;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #DDD8CE;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #8E8B83;
+}
+
+/* Typographic utility for editorial tracking */
+.tracking-architectural {
+  letter-spacing: 0.16em;
+}
+
+.tracking-wide-editorial {
+  letter-spacing: 0.08em;
+}
+
+/* Hide scrollbar for clean horizontal galleries */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
 }
