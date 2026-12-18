@@ -27,7 +27,7 @@ export default function PortraitPlaceholder({ src, className }: PortraitProps) {
           alt="Devashree Vaid — Interior Designer"
           fill
           priority
-          sizes="(max-width: 768px) 100vw, 420px)"
+          sizes="(max-width: 768px) 100vw, 420px"
           onError={() => setImageError(true)}
           className="object-cover object-top transition-transform duration-1000 ease-out group-hover:scale-[1.02]"
         />

@@ -8,19 +8,62 @@ export interface ProjectImage {
   span?: "col-span-1" | "col-span-2" | "col-span-12" | "col-span-6" | "col-span-8" | "col-span-4";
 }
 
+export interface ProjectGallerySection {
+  id: string;
+  number: string;
+  eyebrow: string;
+  title: string;
+  description: string;
+  processStages?: {
+    title: string;
+    items: string[];
+  }[];
+  note?: string;
+  images: ProjectImage[];
+}
+
+export interface ProjectCaseStudy {
+  overview: {
+    heading: string;
+    text: string;
+  };
+  designChallenge: {
+    heading: string;
+    text: string;
+  };
+  designApproach: {
+    heading: string;
+    text: string;
+  };
+  designSolution: {
+    heading: string;
+    text: string;
+  };
+  keyFeatures: string[];
+  materials: {
+    heading: string;
+    text: string;
+  };
+  designIntent: {
+    heading: string;
+    text: string;
+  };
+}
+
 export interface Project {
   id: string;
   slug: string;
   number: string;
   title: string;
   subtitle: string;
-  category: "Residential" | "Commercial" | "Hospitality";
+  category: "Residential" | "Commercial" | "Hospitality" | "Healthcare Interior Design";
   year: string;
   location: string;
   scope: string[];
   area?: string;
   summary: string;
   description: string;
+  caseStudy?: ProjectCaseStudy;
   concept: {
     headline: string;
     narrative: string;
@@ -39,6 +82,7 @@ export interface Project {
   softwareUsed: string[];
   coverImage: ProjectImage;
   images: ProjectImage[];
+  gallerySections?: ProjectGallerySection[];
 }
 
 export const projectsData: Project[] = [
@@ -47,14 +91,48 @@ export const projectsData: Project[] = [
     slug: "restructuring-waiting-in-government-opds-through-a-seating-system",
     number: "01",
     title: "Restructuring Waiting in Government OPDs Through a Seating System",
-    subtitle: "An empathetic public healthcare seating system and spatial intervention enhancing patient dignity.",
-    category: "Commercial",
-    year: "2024",
+    subtitle: "A modular seating intervention designed to improve comfort, accessibility, hygiene and spatial organization in government hospital outpatient waiting areas.",
+    category: "Healthcare Interior Design",
+    year: "2025–2026",
     location: "Vadodara, Gujarat",
-    scope: ["Spatial Architecture", "Public Systems", "Ergonomics", "3D Visualization"],
+    scope: ["Healthcare Interior Design", "Modular Seating System", "Ergonomics", "Spatial Organization"],
     area: "4,200 sq.ft",
-    summary: "A public healthcare interior and modular seating intervention aimed at organizing circulation, improving patient dignity, and reducing waiting anxiety in high-density outpatient departments.",
-    description: "Conceived as a human-centric public design intervention, this project restructures the chaotic waiting environments of municipal outpatient departments. By introducing modular, high-durability seating units with integrated queue management and natural ventilation pathways, the space reduces spatial tension while providing clear visual orientation.",
+    summary: "A modular seating intervention designed to improve comfort, accessibility, hygiene and spatial organization in government hospital outpatient waiting areas.",
+    description: "Government hospital OPD waiting areas often accommodate large numbers of patients for extended periods. Existing seating frequently lacks ergonomic support, accessibility and hygienic detailing, while poorly organized seating can obstruct circulation. This project explores how a modular seating system can improve the waiting experience without requiring changes to the existing hospital architecture.",
+    caseStudy: {
+      overview: {
+        heading: "Project Overview",
+        text: "Government hospital OPD waiting areas often accommodate large numbers of patients for extended periods. Existing seating frequently lacks ergonomic support, accessibility and hygienic detailing, while poorly organized seating can obstruct circulation. This project explores how a modular seating system can improve the waiting experience without requiring changes to the existing hospital architecture."
+      },
+      designChallenge: {
+        heading: "The Challenge",
+        text: "Observations at GMERS Hospital and SSG Hospital in Vadodara highlighted issues such as overcrowded waiting zones, circulation conflicts, inadequate seating support, limited accessibility and maintenance concerns. The design needed to respond to these practical challenges within the constraints of a busy government healthcare environment."
+      },
+      designApproach: {
+        heading: "Design Approach",
+        text: "The project translates on-site observations, user behaviour studies, ergonomic considerations and comparative furniture research into a modular seating solution. The approach prioritizes individual seating comfort, organized circulation, easy maintenance and adaptability to different OPD layouts."
+      },
+      designSolution: {
+        heading: "The Design Solution",
+        text: "A modular, beam-mounted seating system with individual contoured seats and backrests. Its adaptable arrangement allows multiple seating configurations while maintaining a consistent design language."
+      },
+      keyFeatures: [
+        "Modular 2, 3, 4 and 5-seater configurations",
+        "Ergonomically contoured individual seats and backrests",
+        "Fold-up intermediate armrests",
+        "Integrated hooks for personal belongings",
+        "Optional child seating and footrest",
+        "Replaceable seating components for easier maintenance"
+      ],
+      materials: {
+        heading: "Material & Construction",
+        text: "A powder-coated mild steel structural frame paired with moulded polypropylene seats, backrests and armrests. The combination is intended to provide structural durability, smooth easy-to-clean surfaces and replaceable components."
+      },
+      designIntent: {
+        heading: "Design Intent",
+        text: "Supporting care through comfort — transforming a functional hospital waiting area into a more organized, accessible and dignified patient environment through thoughtful furniture design."
+      }
+    },
     concept: {
       headline: "Human-Centric Ergonomics & Order",
       narrative: "Transforming high-stress public waiting zones into dignified, intuitive environments through modular furniture geometry and spatial zoning.",
@@ -80,66 +158,420 @@ export const projectsData: Project[] = [
     softwareUsed: ["AutoCAD", "SketchUp", "Enscape", "Adobe Photoshop"],
     coverImage: {
       id: "img-01-cover",
-      url: "/projects/restructuring-waiting-in-government-opds-through-a-seating-system/cover.jpg",
-      alt: "Restructuring Waiting in Government OPDs - Modular seating layout and waiting atrium",
-      caption: "Main outpatient waiting atrium featuring modular tandem seating islands and intuitive spatial circulation.",
+      url: "/Thesis/cover.png",
+      alt: "Restructuring Waiting in Government OPDs Through a Seating System - Cover",
+      caption: "Restructuring Waiting in Government OPDs Through a Seating System — modular seating intervention.",
       aspectRatio: "16/9",
       type: "hero"
     },
     images: [
       {
         id: "img-01-01",
-        url: "/projects/restructuring-waiting-in-government-opds-through-a-seating-system/01-waiting-hall.jpg",
-        alt: "Wide perspective of the OPD waiting hall and seating clusters",
-        caption: "Wide view of the main waiting hall demonstrating staggered seating modules and daylight integration.",
-        aspectRatio: "16/9",
+        url: "/Thesis/bench1.jpg",
+        alt: "Existing OPD Seating - Bench-1, SSG Hospital, (Sir SayajiRao General Hospital) Vadodara.",
+        caption: "Existing OPD Seating - Bench-1, SSG Hospital, (Sir SayajiRao General Hospital) Vadodara.",
+        aspectRatio: "3/2",
         type: "spatial-wide",
-        span: "col-span-12"
+        span: "col-span-4"
       },
       {
         id: "img-01-02",
-        url: "/projects/restructuring-waiting-in-government-opds-through-a-seating-system/02-seating-detail.jpg",
-        alt: "Detail of anti-microbial seating module and armrest joint",
-        caption: "Ergonomic detail study: modular compact laminate seating with counter-sunk tamper-proof fasteners.",
-        aspectRatio: "4/5",
-        type: "millwork-joinery",
-        span: "col-span-6"
+        url: "/Thesis/bench2.jpg",
+        alt: "Existing OPD Seating - Bench-2, SSG Hospital, (Sir SayajiRao General Hospital) Vadodara.",
+        caption: "Existing OPD Seating - Bench-2, SSG Hospital, (Sir SayajiRao General Hospital) Vadodara.",
+        aspectRatio: "3/2",
+        type: "spatial-wide",
+        span: "col-span-4"
       },
       {
         id: "img-01-03",
-        url: "/projects/restructuring-waiting-in-government-opds-through-a-seating-system/03-circulation-plan.jpg",
-        alt: "Axonometric zoning diagram showing circulation flow and seating placement",
-        caption: "Circulation diagram illustrating separated emergency lanes, consultation access, and waiting pockets.",
-        aspectRatio: "4/5",
-        type: "axonometric-plan",
-        span: "col-span-6"
+        url: "/Thesis/bench3.jpg",
+        alt: "Existing OPD Seating - Bench-3, SSG Hospital, (Sir SayajiRao General Hospital) Vadodara.",
+        caption: "Existing OPD Seating - Bench-3, SSG Hospital, (Sir SayajiRao General Hospital) Vadodara.",
+        aspectRatio: "3/2",
+        type: "spatial-wide",
+        span: "col-span-4"
       },
       {
         id: "img-01-04",
-        url: "/projects/restructuring-waiting-in-government-opds-through-a-seating-system/04-queue-signage.jpg",
-        alt: "Integrated directional signage and queue management pillar",
-        caption: "Wayfinding integration: modular signage pillars seamlessly connected to seating base structures.",
-        aspectRatio: "16/9",
-        type: "perspective",
-        span: "col-span-12"
+        url: "/Thesis/bench4.jpeg",
+        alt: "Existing OPD Seating - Bench-1, GMERS Hospital (Gujarat Medical Education and Research Society) Vadodara.",
+        caption: "Existing OPD Seating - Bench-1, GMERS Hospital (Gujarat Medical Education and Research Society) Vadodara.",
+        aspectRatio: "4/5",
+        type: "detail-material",
+        span: "col-span-6"
       },
       {
         id: "img-01-05",
-        url: "/projects/restructuring-waiting-in-government-opds-through-a-seating-system/05-daylight-study.jpg",
-        alt: "Lighting study showing natural daylight penetration across waiting benches",
-        caption: "Daylight simulation: skylight illumination casting soft shadows across the terrazzo floor.",
-        aspectRatio: "4/3",
-        type: "lighting-study",
+        url: "/Thesis/bench5.jpeg",
+        alt: "Existing OPD Seating - Bench-2, GMERS Hospital (Gujarat Medical Education and Research Society) Vadodara.",
+        caption: "Existing OPD Seating - Bench-2, GMERS Hospital (Gujarat Medical Education and Research Society) Vadodara.",
+        aspectRatio: "4/5",
+        type: "detail-material",
         span: "col-span-6"
       },
       {
         id: "img-01-06",
-        url: "/projects/restructuring-waiting-in-government-opds-through-a-seating-system/06-material-palette.jpg",
-        alt: "Material sample board with laminate, powder-coated steel and terrazzo",
-        caption: "Materiality composition: tactile balance of hygienic surfaces, robust steel, and acoustic felt.",
-        aspectRatio: "4/3",
-        type: "detail-material",
-        span: "col-span-6"
+        url: "/Thesis/Uncomfortable.jpeg",
+        alt: "Patients experiencing discomfort and lack of ergonomic support on existing OPD benches.",
+        caption: "Problem Identification — Patients experiencing discomfort and inadequate ergonomic support on existing OPD waiting benches.",
+        aspectRatio: "3/2",
+        type: "perspective",
+        span: "col-span-12"
+      },
+      {
+        id: "img-01-07",
+        url: "/Thesis/uc1.jpg",
+        alt: "Observed patient posture strain on existing hospital waiting bench 01.",
+        caption: "Observed Discomfort 01 — Inadequate back and armrest support during extended OPD waiting.",
+        aspectRatio: "4/5",
+        type: "perspective",
+        span: "col-span-4"
+      },
+      {
+        id: "img-01-08",
+        url: "/Thesis/uc2.jpg",
+        alt: "Observed patient posture strain on existing hospital waiting bench 02.",
+        caption: "Observed Discomfort 02 — Awkward seating posture and lack of personal space definition.",
+        aspectRatio: "4/5",
+        type: "perspective",
+        span: "col-span-4"
+      },
+      {
+        id: "img-01-09",
+        url: "/Thesis/uc3.jpg",
+        alt: "Observed patient posture strain on existing hospital waiting bench 03.",
+        caption: "Observed Discomfort 03 — Insufficient ergonomic support across diverse patient age groups.",
+        aspectRatio: "4/5",
+        type: "perspective",
+        span: "col-span-4"
+      }
+    ],
+    gallerySections: [
+      {
+        id: "sec-01-cover",
+        number: "01",
+        eyebrow: "COVER PAGE",
+        title: "Modular OPD Seating Intervention",
+        description: "Overview visualization of the proposed modular seating system designed for government hospital outpatient waiting areas.",
+        images: [
+          {
+            id: "img-01-cover",
+            url: "/Thesis/cover.png",
+            alt: "Restructuring Waiting in Government OPDs Through a Seating System - Cover",
+            caption: "Restructuring Waiting in Government OPDs Through a Seating System — modular seating intervention.",
+            aspectRatio: "16/9",
+            type: "hero",
+            span: "col-span-12"
+          }
+        ]
+      },
+      {
+        id: "sec-02-existing-benches",
+        number: "02",
+        eyebrow: "EXISTING BENCHES",
+        title: "Existing OPD Waiting Benches",
+        description: "On-site documentation of existing waiting room benches at SSG Hospital and GMERS Hospital in Vadodara, recording current seating geometry, material wear, and spatial arrangement.",
+        images: [
+          {
+            id: "img-01-01",
+            url: "/Thesis/bench1.jpg",
+            alt: "Existing OPD Seating - Bench-1, SSG Hospital, (Sir SayajiRao General Hospital) Vadodara.",
+            caption: "Existing OPD Seating - Bench-1, SSG Hospital, (Sir SayajiRao General Hospital) Vadodara.",
+            aspectRatio: "3/2",
+            type: "spatial-wide",
+            span: "col-span-4"
+          },
+          {
+            id: "img-01-02",
+            url: "/Thesis/bench2.jpg",
+            alt: "Existing OPD Seating - Bench-2, SSG Hospital, (Sir SayajiRao General Hospital) Vadodara.",
+            caption: "Existing OPD Seating - Bench-2, SSG Hospital, (Sir SayajiRao General Hospital) Vadodara.",
+            aspectRatio: "3/2",
+            type: "spatial-wide",
+            span: "col-span-4"
+          },
+          {
+            id: "img-01-03",
+            url: "/Thesis/bench3.jpg",
+            alt: "Existing OPD Seating - Bench-3, SSG Hospital, (Sir SayajiRao General Hospital) Vadodara.",
+            caption: "Existing OPD Seating - Bench-3, SSG Hospital, (Sir SayajiRao General Hospital) Vadodara.",
+            aspectRatio: "3/2",
+            type: "spatial-wide",
+            span: "col-span-4"
+          },
+          {
+            id: "img-01-04",
+            url: "/Thesis/bench4.jpeg",
+            alt: "Existing OPD Seating - Bench-1, GMERS Hospital (Gujarat Medical Education and Research Society) Vadodara.",
+            caption: "Existing OPD Seating - Bench-1, GMERS Hospital (Gujarat Medical Education and Research Society) Vadodara.",
+            aspectRatio: "4/5",
+            type: "detail-material",
+            span: "col-span-4"
+          },
+          {
+            id: "img-01-05",
+            url: "/Thesis/bench5.jpeg",
+            alt: "Existing OPD Seating - Bench-2, GMERS Hospital (Gujarat Medical Education and Research Society) Vadodara.",
+            caption: "Existing OPD Seating - Bench-2, GMERS Hospital (Gujarat Medical Education and Research Society) Vadodara.",
+            aspectRatio: "4/5",
+            type: "detail-material",
+            span: "col-span-4"
+          }
+        ]
+      },
+      {
+        id: "sec-03-uncomfortable-seating",
+        number: "03",
+        eyebrow: "OBSERVED DISCOMFORT",
+        title: "Users Sitting Uncomfortably on Existing Benches",
+        description: "Field observations illustrating posture strain, inadequate lumbar and armrest support, and lack of personal space definition experienced by patients and attendants during long waits.",
+        images: [
+          {
+            id: "img-01-06",
+            url: "/Thesis/Uncomfortable.jpeg",
+            alt: "Patients experiencing discomfort and lack of ergonomic support on existing OPD benches.",
+            caption: "Problem Identification — Patients experiencing discomfort and inadequate ergonomic support on existing OPD waiting benches.",
+            aspectRatio: "3/2",
+            type: "perspective",
+            span: "col-span-12"
+          },
+          {
+            id: "img-01-07",
+            url: "/Thesis/uc1.jpg",
+            alt: "Observed patient posture strain on existing hospital waiting bench 01.",
+            caption: "Observed Discomfort 01 — Inadequate back and armrest support during extended OPD waiting.",
+            aspectRatio: "4/5",
+            type: "perspective",
+            span: "col-span-4"
+          },
+          {
+            id: "img-01-08",
+            url: "/Thesis/uc2.jpg",
+            alt: "Observed patient posture strain on existing hospital waiting bench 02.",
+            caption: "Observed Discomfort 02 — Awkward seating posture and lack of personal space definition.",
+            aspectRatio: "4/5",
+            type: "perspective",
+            span: "col-span-4"
+          },
+          {
+            id: "img-01-09",
+            url: "/Thesis/uc3.jpg",
+            alt: "Observed patient posture strain on existing hospital waiting bench 03.",
+            caption: "Observed Discomfort 03 — Insufficient ergonomic support across diverse patient age groups.",
+            aspectRatio: "4/5",
+            type: "perspective",
+            span: "col-span-4"
+          }
+        ]
+      },
+      {
+        id: "sec-04-seating-failures",
+        number: "04",
+        eyebrow: "SEATING FAILURES",
+        title: "Standardised Seating Failure and Understanding the Misfit",
+        description: "Diagnostic breakdown of ergonomic, structural, hygiene, and circulation failures identified in existing government hospital OPD waiting benches.",
+        images: [
+          {
+            id: "img-01-10",
+            url: "/Thesis/seatingfailures.png",
+            alt: "Analysis of seating failures in existing government OPD benches 01",
+            caption: "Seating Failures Analysis 01 — Ergonomic, structural, and spatial shortcomings of existing OPD benches.",
+            aspectRatio: "16/9",
+            type: "axonometric-plan",
+            span: "col-span-6"
+          },
+          {
+            id: "img-01-11",
+            url: "/Thesis/seatingfailuress.png",
+            alt: "Analysis of seating failures in existing government OPD benches 02",
+            caption: "Seating Failures Analysis 02 — Maintenance, hygiene, and accessibility gaps in existing waiting areas.",
+            aspectRatio: "16/9",
+            type: "axonometric-plan",
+            span: "col-span-6"
+          }
+        ]
+      },
+      {
+        id: "sec-05-ideal-seating",
+        number: "05",
+        eyebrow: "IDEAL SEATING • DESIGN SYNTHESIS",
+        title: "Ideal Seating (Design Synthesis)",
+        description: "Ergonomic and anthropometric benchmarks derived from user behaviour and comparative furniture research—defining seat height, depth, backrest contour, spacing, and accessibility.",
+        images: [
+          {
+            id: "img-01-12",
+            url: "/Thesis/Screenshot 2026-12-15 132611.png",
+            alt: "Ideal seating design synthesis diagram 01",
+            caption: "Design Synthesis 01 — Ergonomic posture and anthropometric seating parameters.",
+            aspectRatio: "1/1",
+            type: "axonometric-plan",
+            span: "col-span-4"
+          },
+          {
+            id: "img-01-13",
+            url: "/Thesis/Screenshot 2026-12-15 133613.png",
+            alt: "Ideal seating design synthesis diagram 02",
+            caption: "Design Synthesis 02 — Ideal seating proportions, spacing, and accessibility criteria.",
+            aspectRatio: "16/9",
+            type: "axonometric-plan",
+            span: "col-span-8"
+          }
+        ]
+      },
+      {
+        id: "sec-06-technical-drawings",
+        number: "06",
+        eyebrow: "TECHNICAL DRAWINGS",
+        title: "Technical Drawings",
+        description: "Dimensioned plans, elevations, sections, and assembly details specifying the powder-coated mild steel beam frame, contoured polypropylene shells, fold-up armrests, and replaceable parts.",
+        images: [
+          {
+            id: "img-01-14",
+            url: "/Thesis/19.png",
+            alt: "Technical drawing sheet 01 — Modular OPD seating dimensions and orthographic views",
+            caption: "Technical Drawing Sheet 01 — Orthographic plans, elevations, and primary dimensions.",
+            aspectRatio: "3/2",
+            type: "axonometric-plan",
+            span: "col-span-12"
+          },
+          {
+            id: "img-01-15",
+            url: "/Thesis/20.png",
+            alt: "Technical drawing sheet 02 — Modular beam and seating assembly details",
+            caption: "Technical Drawing Sheet 02 — Structural beam mounting, frame detailing, and section views.",
+            aspectRatio: "3/2",
+            type: "axonometric-plan",
+            span: "col-span-12"
+          },
+          {
+            id: "img-01-16",
+            url: "/Thesis/21.png",
+            alt: "Technical drawing sheet 03 — Component specifications and modular configurations",
+            caption: "Technical Drawing Sheet 03 — Component joinery, armrest mechanism, and modular layout specifications.",
+            aspectRatio: "3/2",
+            type: "axonometric-plan",
+            span: "col-span-12"
+          }
+        ]
+      },
+      {
+        id: "sec-07-design-features",
+        number: "07",
+        eyebrow: "DESIGN FEATURES",
+        title: "Key Features of the Proposed Seating System",
+        description: "Functional and ergonomic details integrated into the modular seating unit—contoured shells, fold-up intermediate armrests, personal-belonging storage hooks, and an optional elevated child seat with footrest.",
+        images: [
+          {
+            id: "img-01-17",
+            url: "/Thesis/image.png",
+            alt: "Contoured seat and backrest ergonomic detail",
+            caption: "Contoured Seat & Backrest — Ergonomically profiled individual shells supporting healthy posture during extended waits.",
+            aspectRatio: "3/2",
+            type: "millwork-joinery",
+            span: "col-span-8"
+          },
+          {
+            id: "img-01-18",
+            url: "/Thesis/foldup.png",
+            alt: "Fold-up intermediate armrest detail",
+            caption: "Fold-Up Armrest — Pivoting intermediate armrest allowing flexible seating support and easier lateral access.",
+            aspectRatio: "1/1",
+            type: "millwork-joinery",
+            span: "col-span-4"
+          },
+          {
+            id: "img-01-19",
+            url: "/Thesis/storage.png",
+            alt: "Integrated storage hook detail for personal belongings",
+            caption: "Storage Integration — Integrated hooks keeping bags and personal belongings off the hospital floor.",
+            aspectRatio: "3/2",
+            type: "detail-material",
+            span: "col-span-6"
+          },
+          {
+            id: "img-01-20",
+            url: "/Thesis/child seat.png",
+            alt: "Elevated child seat with attached footrest",
+            caption: "Child Seat with Footrest — Optional high-level child seating with an attached footrest for safer, comfortable family waiting.",
+            aspectRatio: "3/2",
+            type: "detail-material",
+            span: "col-span-6"
+          }
+        ]
+      },
+      {
+        id: "sec-08-manufacturing-process",
+        number: "08",
+        eyebrow: "MANUFACTURING & MODEL MAKING",
+        title: "Manufacturing Process",
+        description: "Production workflow spanning steel frame fabrication, polypropylene seat moulding, and modular assembly, alongside physical model making.",
+        processStages: [
+          {
+            title: "Frame Fabrication",
+            items: [
+              "Mild steel cutting",
+              "Welding",
+              "Surface finishing",
+              "Powder coating"
+            ]
+          },
+          {
+            title: "Seat Production",
+            items: [
+              "Polypropylene injection moulding",
+              "Trimming",
+              "Quality inspection"
+            ]
+          },
+          {
+            title: "Assembly",
+            items: [
+              "Seat installation",
+              "Armrest fixing",
+              "Final inspection"
+            ]
+          }
+        ],
+        note: "The manufacturing process can be scaled up for mass production and government procurement.",
+        images: [
+          {
+            id: "img-01-21",
+            url: "/Thesis/seatproduction.png",
+            alt: "Seat production and manufacturing process stages",
+            caption: "Manufacturing Process — Frame fabrication, polypropylene injection moulding, and modular assembly.",
+            aspectRatio: "21/9",
+            type: "detail-material",
+            span: "col-span-8"
+          },
+          {
+            id: "img-01-22",
+            url: "/Thesis/modelmaking.png",
+            alt: "Physical model making process",
+            caption: "Model Making Process — Fabricating and assembling the scaled physical study model.",
+            aspectRatio: "4/3",
+            type: "millwork-joinery",
+            span: "col-span-4"
+          }
+        ]
+      },
+      {
+        id: "sec-09-model-prototype",
+        number: "09",
+        eyebrow: "PROTOTYPE",
+        title: "Model Prototype in 1:5 Scale",
+        description: "Physical 1:5 scale prototype demonstrating the beam-mounted modular geometry, contoured seat shells, fold-up armrests, and overall structural proportions.",
+        images: [
+          {
+            id: "img-01-23",
+            url: "/Thesis/ModelPrototype.png",
+            alt: "Model prototype of the modular OPD seating system in 1:5 scale",
+            caption: "Model Prototype in 1:5 Scale — Physical scaled model of the modular OPD seating intervention.",
+            aspectRatio: "3/2",
+            type: "perspective",
+            span: "col-span-12"
+          }
+        ]
       }
     ]
   },
@@ -181,9 +613,9 @@ export const projectsData: Project[] = [
     softwareUsed: ["AutoCAD", "SketchUp", "Enscape", "Adobe Photoshop"],
     coverImage: {
       id: "img-02-cover",
-      url: "/projects/residential-kitchen/cover.jpg",
-      alt: "Residential Kitchen - Monolithic quartzite island and warm oak cabinetry",
-      caption: "Central kitchen island with waterfall quartzite edge and continuous white oak cabinetry.",
+      url: "/kitchen/kitchen_cover.png",
+      alt: "Residential Kitchen - Cover visualization",
+      caption: "Residential Kitchen — Proposed culinary space and millwork visualization.",
       aspectRatio: "16/9",
       type: "hero"
     },
@@ -242,6 +674,134 @@ export const projectsData: Project[] = [
         type: "millwork-joinery",
         span: "col-span-4"
       }
+    ],
+    gallerySections: [
+      {
+        id: "sec-01-existing-kitchen",
+        number: "01",
+        eyebrow: "EXISTING CONDITION",
+        title: "Existing Residential Kitchen",
+        description: "On-site photographic documentation of the existing residential kitchen layout, cabinetry, appliance placement, entrance corridor, and adjacent utility area.",
+        images: [
+          {
+            id: "img-02-ex-01",
+            url: "/projects/residential-kitchen/existing-01.png",
+            alt: "Existing residential kitchen sink counter and L-shaped cabinetry",
+            caption: "Existing Kitchen — Sink counter, water purifier wall, and tall storage unit.",
+            aspectRatio: "4/5",
+            type: "spatial-wide",
+            span: "col-span-4"
+          },
+          {
+            id: "img-02-ex-02",
+            url: "/projects/residential-kitchen/existing-02.png",
+            alt: "Existing residential kitchen cooktop counter and upper cabinets",
+            caption: "Existing Kitchen — Cooktop elevation, chimney, and overhead storage.",
+            aspectRatio: "4/5",
+            type: "spatial-wide",
+            span: "col-span-4"
+          },
+          {
+            id: "img-02-ex-04",
+            url: "/projects/residential-kitchen/existing-04.png",
+            alt: "Existing residential kitchen corridor looking toward dining and living zone",
+            caption: "Existing Kitchen — Circulation corridor and entry opening.",
+            aspectRatio: "4/5",
+            type: "perspective",
+            span: "col-span-4"
+          },
+          {
+            id: "img-02-ex-03",
+            url: "/projects/residential-kitchen/existing-03.jpg",
+            alt: "Existing residential kitchen refrigerator, microwave counter, and utility door",
+            caption: "Existing Kitchen — Refrigerator niche, microwave counter, and utility door.",
+            aspectRatio: "16/9",
+            type: "spatial-wide",
+            span: "col-span-8"
+          },
+          {
+            id: "img-02-ex-05",
+            url: "/projects/residential-kitchen/existing-05.png",
+            alt: "Existing adjacent utility and washing machine area",
+            caption: "Existing Utility — Adjacent washing area and window ventilation.",
+            aspectRatio: "4/5",
+            type: "detail-material",
+            span: "col-span-4"
+          }
+        ]
+      },
+      {
+        id: "sec-02-working-drawings",
+        number: "02",
+        eyebrow: "WORKING DRAWINGS",
+        title: "Working Drawings",
+        description: "Dimensioned floor plans and detailed joinery drawings for the residential kitchen layout, cabinetry elevations, and millwork execution.",
+        images: [
+          {
+            id: "img-02-wd-01",
+            url: "/kitchen/Drawings/Plan_1.jpg",
+            alt: "Residential kitchen working drawing Plan 1",
+            caption: "Working Drawing — Plan 01.",
+            aspectRatio: "3/2",
+            type: "axonometric-plan",
+            span: "col-span-4"
+          },
+          {
+            id: "img-02-wd-02",
+            url: "/kitchen/Drawings/Plan_2.jpg",
+            alt: "Residential kitchen working drawing Plan 2",
+            caption: "Working Drawing — Plan 02.",
+            aspectRatio: "3/2",
+            type: "axonometric-plan",
+            span: "col-span-4"
+          },
+          {
+            id: "img-02-wd-03",
+            url: "/kitchen/Drawings/Plan_3.jpg",
+            alt: "Residential kitchen working drawing Plan 3",
+            caption: "Working Drawing — Plan 03.",
+            aspectRatio: "3/2",
+            type: "axonometric-plan",
+            span: "col-span-4"
+          },
+          {
+            id: "img-02-wd-04",
+            url: "/kitchen/Drawings/Detail_1.jpg",
+            alt: "Residential kitchen working drawing Detail 1",
+            caption: "Millwork Detail — Sheet 01.",
+            aspectRatio: "3/2",
+            type: "millwork-joinery",
+            span: "col-span-4"
+          },
+          {
+            id: "img-02-wd-05",
+            url: "/kitchen/Drawings/Detail_2.jpg",
+            alt: "Residential kitchen working drawing Detail 2",
+            caption: "Millwork Detail — Sheet 02.",
+            aspectRatio: "3/2",
+            type: "millwork-joinery",
+            span: "col-span-4"
+          },
+          {
+            id: "img-02-wd-06",
+            url: "/kitchen/Drawings/Detail_3.jpg",
+            alt: "Residential kitchen working drawing Detail 3",
+            caption: "Millwork Detail — Sheet 03.",
+            aspectRatio: "3/2",
+            type: "millwork-joinery",
+            span: "col-span-4"
+          },
+          {
+            id: "img-02-wd-07",
+            url: "/kitchen/Drawings/Final_detail.jpg",
+            alt: "Residential kitchen working drawing Final Detail",
+            caption: "Final Detail Sheet.",
+            aspectRatio: "3/2",
+            type: "millwork-joinery",
+            span: "col-span-4"
+          }
+        ]
+      }
     ]
   },
   {
@@ -281,66 +841,482 @@ export const projectsData: Project[] = [
     softwareUsed: ["AutoCAD", "SketchUp", "Enscape", "Adobe Photoshop"],
     coverImage: {
       id: "img-03-cover",
-      url: "/projects/florelia-the-art-of-sitting-beautifully/cover.jpg",
-      alt: "Florelia Chair - Sculptural armchair in cream bouclé and steam-bent walnut",
-      caption: "The Florelia Armchair: organic bentwood contours cradling a plush bouclé seat shell.",
-      aspectRatio: "16/9",
+      url: "/florelia/florelia_cover.jpg",
+      alt: "Florelia — The Art of Sitting Beautifully Cover",
+      caption: "Florelia — The Art of Sitting Beautifully.",
+      aspectRatio: "4/5",
       type: "hero"
     },
     images: [
       {
         id: "img-03-01",
-        url: "/projects/florelia-the-art-of-sitting-beautifully/01-chair-profile.jpg",
-        alt: "Side profile of the Florelia armchair highlighting the sweeping armrest",
-        caption: "Side profile study: sweeping walnut wood armrest transitioning into slim tapered legs.",
-        aspectRatio: "16/9",
-        type: "spatial-wide",
-        span: "col-span-12"
+        url: "/florelia/-1.jpeg",
+        alt: "Florelia seating exploration — Plate 01",
+        caption: "Florelia — Plate 01.",
+        aspectRatio: "4/5",
+        type: "perspective",
+        span: "col-span-4"
       },
       {
         id: "img-03-02",
-        url: "/projects/florelia-the-art-of-sitting-beautifully/02-fabric-texture.jpg",
-        alt: "Close-up of hand-stitched bouclé wool texture and wood joint",
-        caption: "Tactile detail: cream bouclé wool weave meeting precision-mortised walnut joint.",
+        url: "/florelia/0.jpeg",
+        alt: "Florelia seating exploration — Plate 02",
+        caption: "Florelia — Plate 02.",
         aspectRatio: "4/5",
-        type: "detail-material",
-        span: "col-span-6"
+        type: "perspective",
+        span: "col-span-4"
       },
       {
         id: "img-03-03",
-        url: "/projects/florelia-the-art-of-sitting-beautifully/03-gallery-setting.jpg",
-        alt: "Pair of Florelia chairs in a minimal gallery setting with warm lighting",
-        caption: "Gallery arrangement: twin Florelia chairs framed by natural daylight and raw plaster walls.",
+        url: "/florelia/1.jpeg",
+        alt: "Florelia seating exploration — Plate 03",
+        caption: "Florelia — Plate 03.",
         aspectRatio: "4/5",
         type: "perspective",
-        span: "col-span-6"
+        span: "col-span-4"
       },
       {
         id: "img-03-04",
-        url: "/projects/florelia-the-art-of-sitting-beautifully/04-ergonomic-lines.jpg",
-        alt: "Wireframe model of curvature and lumbar support contours",
-        caption: "Ergonomic study: computational curvature analysis optimizing seating angle and support.",
-        aspectRatio: "16/9",
-        type: "axonometric-plan",
-        span: "col-span-12"
+        url: "/florelia/2.jpeg",
+        alt: "Florelia seating exploration — Plate 04",
+        caption: "Florelia — Plate 04.",
+        aspectRatio: "4/5",
+        type: "perspective",
+        span: "col-span-4"
       },
       {
         id: "img-03-05",
-        url: "/projects/florelia-the-art-of-sitting-beautifully/05-brass-cap-detail.jpg",
-        alt: "Detail of brushed brass foot cap meeting polished hardwood floor",
-        caption: "Hardware detail: custom machined brass leg ferrule with concealed rubber floor glide.",
-        aspectRatio: "4/3",
-        type: "detail-material",
-        span: "col-span-6"
+        url: "/florelia/3.jpeg",
+        alt: "Florelia seating exploration — Plate 05",
+        caption: "Florelia — Plate 05.",
+        aspectRatio: "4/5",
+        type: "perspective",
+        span: "col-span-4"
       },
       {
         id: "img-03-06",
-        url: "/projects/florelia-the-art-of-sitting-beautifully/06-prototype-workshop.jpg",
-        alt: "Artisanal woodworking workshop showing steam bending jig",
-        caption: "Prototyping phase: hand-crafting steam-bent timber frames in the local artisan workshop.",
-        aspectRatio: "4/3",
+        url: "/florelia/4.jpeg",
+        alt: "Florelia seating exploration — Plate 06",
+        caption: "Florelia — Plate 06.",
+        aspectRatio: "4/5",
+        type: "perspective",
+        span: "col-span-4"
+      },
+      {
+        id: "img-03-07",
+        url: "/florelia/5.jpeg",
+        alt: "Florelia seating exploration — Plate 07",
+        caption: "Florelia — Plate 07.",
+        aspectRatio: "4/5",
+        type: "perspective",
+        span: "col-span-4"
+      },
+      {
+        id: "img-03-08",
+        url: "/florelia/6.jpeg",
+        alt: "Florelia seating exploration — Plate 08",
+        caption: "Florelia — Plate 08.",
+        aspectRatio: "4/5",
+        type: "perspective",
+        span: "col-span-4"
+      },
+      {
+        id: "img-03-09",
+        url: "/florelia/7.jpeg",
+        alt: "Florelia seating exploration — Plate 09",
+        caption: "Florelia — Plate 09.",
+        aspectRatio: "4/5",
+        type: "perspective",
+        span: "col-span-4"
+      },
+      {
+        id: "img-03-10",
+        url: "/florelia/8.jpeg",
+        alt: "Florelia seating exploration — Plate 10",
+        caption: "Florelia — Plate 10.",
+        aspectRatio: "16/9",
         type: "spatial-wide",
-        span: "col-span-6"
+        span: "col-span-12"
+      },
+      {
+        id: "img-03-11",
+        url: "/florelia/9.jpeg",
+        alt: "Florelia seating exploration — Plate 11",
+        caption: "Florelia — Plate 11.",
+        aspectRatio: "4/5",
+        type: "perspective",
+        span: "col-span-4"
+      },
+      {
+        id: "img-03-12",
+        url: "/florelia/10.jpeg",
+        alt: "Florelia seating exploration — Plate 12",
+        caption: "Florelia — Plate 12.",
+        aspectRatio: "4/5",
+        type: "perspective",
+        span: "col-span-4"
+      },
+      {
+        id: "img-03-13",
+        url: "/florelia/11.jpeg",
+        alt: "Florelia seating exploration — Plate 13",
+        caption: "Florelia — Plate 13.",
+        aspectRatio: "4/5",
+        type: "perspective",
+        span: "col-span-4"
+      },
+      {
+        id: "img-03-14",
+        url: "/florelia/12.jpeg",
+        alt: "Florelia seating exploration — Plate 14",
+        caption: "Florelia — Plate 14.",
+        aspectRatio: "4/5",
+        type: "perspective",
+        span: "col-span-4"
+      },
+      {
+        id: "img-03-15",
+        url: "/florelia/13.jpeg",
+        alt: "Florelia seating exploration — Plate 15",
+        caption: "Florelia — Plate 15.",
+        aspectRatio: "4/5",
+        type: "perspective",
+        span: "col-span-4"
+      },
+      {
+        id: "img-03-16",
+        url: "/florelia/14.jpeg",
+        alt: "Florelia seating exploration — Plate 16",
+        caption: "Florelia — Plate 16.",
+        aspectRatio: "4/5",
+        type: "perspective",
+        span: "col-span-4"
+      },
+      {
+        id: "img-03-17",
+        url: "/florelia/15.jpeg",
+        alt: "Florelia seating exploration — Plate 17",
+        caption: "Florelia — Plate 17.",
+        aspectRatio: "4/5",
+        type: "perspective",
+        span: "col-span-4"
+      },
+      {
+        id: "img-03-18",
+        url: "/florelia/16.jpeg",
+        alt: "Florelia seating exploration — Plate 18",
+        caption: "Florelia — Plate 18.",
+        aspectRatio: "4/5",
+        type: "perspective",
+        span: "col-span-4"
+      },
+      {
+        id: "img-03-19",
+        url: "/florelia/17.jpeg",
+        alt: "Florelia seating exploration — Plate 19",
+        caption: "Florelia — Plate 19.",
+        aspectRatio: "4/5",
+        type: "perspective",
+        span: "col-span-4"
+      },
+      {
+        id: "img-03-20",
+        url: "/florelia/18.jpeg",
+        alt: "Florelia seating exploration — Plate 20",
+        caption: "Florelia — Plate 20.",
+        aspectRatio: "4/5",
+        type: "perspective",
+        span: "col-span-4"
+      },
+      {
+        id: "img-03-21",
+        url: "/florelia/19.jpeg",
+        alt: "Florelia seating exploration — Plate 21",
+        caption: "Florelia — Plate 21.",
+        aspectRatio: "4/5",
+        type: "perspective",
+        span: "col-span-4"
+      }
+    ],
+    gallerySections: [
+      {
+        id: "sec-03-01-process",
+        number: "01",
+        eyebrow: "EXPLORATION & PROTOTYPING",
+        title: "Design Process & Exploration",
+        description: "Sequential visual documentation of form development, ergonomic sculpting, material testing, and workshop prototyping.",
+        images: [
+          {
+            id: "img-03-01",
+            url: "/florelia/-1.jpeg",
+            alt: "Florelia seating exploration — Plate 01",
+            caption: "Florelia — Plate 01.",
+            aspectRatio: "4/5",
+            type: "perspective",
+            span: "col-span-4"
+          },
+          {
+            id: "img-03-02",
+            url: "/florelia/0.jpeg",
+            alt: "Florelia seating exploration — Plate 02",
+            caption: "Florelia — Plate 02.",
+            aspectRatio: "4/5",
+            type: "perspective",
+            span: "col-span-4"
+          },
+          {
+            id: "img-03-03",
+            url: "/florelia/1.jpeg",
+            alt: "Florelia seating exploration — Plate 03",
+            caption: "Florelia — Plate 03.",
+            aspectRatio: "4/5",
+            type: "perspective",
+            span: "col-span-4"
+          },
+          {
+            id: "img-03-04",
+            url: "/florelia/2.jpeg",
+            alt: "Florelia seating exploration — Plate 04",
+            caption: "Florelia — Plate 04.",
+            aspectRatio: "4/5",
+            type: "perspective",
+            span: "col-span-4"
+          },
+          {
+            id: "img-03-05",
+            url: "/florelia/3.jpeg",
+            alt: "Florelia seating exploration — Plate 05",
+            caption: "Florelia — Plate 05.",
+            aspectRatio: "4/5",
+            type: "perspective",
+            span: "col-span-4"
+          },
+          {
+            id: "img-03-06",
+            url: "/florelia/4.jpeg",
+            alt: "Florelia seating exploration — Plate 06",
+            caption: "Florelia — Plate 06.",
+            aspectRatio: "4/5",
+            type: "perspective",
+            span: "col-span-4"
+          },
+          {
+            id: "img-03-07",
+            url: "/florelia/5.jpeg",
+            alt: "Florelia seating exploration — Plate 07",
+            caption: "Florelia — Plate 07.",
+            aspectRatio: "4/5",
+            type: "perspective",
+            span: "col-span-4"
+          },
+          {
+            id: "img-03-08",
+            url: "/florelia/6.jpeg",
+            alt: "Florelia seating exploration — Plate 08",
+            caption: "Florelia — Plate 08.",
+            aspectRatio: "4/5",
+            type: "perspective",
+            span: "col-span-4"
+          },
+          {
+            id: "img-03-09",
+            url: "/florelia/7.jpeg",
+            alt: "Florelia seating exploration — Plate 09",
+            caption: "Florelia — Plate 09.",
+            aspectRatio: "4/5",
+            type: "perspective",
+            span: "col-span-4"
+          },
+          {
+            id: "img-03-10",
+            url: "/florelia/8.jpeg",
+            alt: "Florelia seating exploration — Plate 10",
+            caption: "Florelia — Plate 10.",
+            aspectRatio: "16/9",
+            type: "spatial-wide",
+            span: "col-span-12"
+          },
+          {
+            id: "img-03-11",
+            url: "/florelia/9.jpeg",
+            alt: "Florelia seating exploration — Plate 11",
+            caption: "Florelia — Plate 11.",
+            aspectRatio: "4/5",
+            type: "perspective",
+            span: "col-span-4"
+          },
+          {
+            id: "img-03-12",
+            url: "/florelia/10.jpeg",
+            alt: "Florelia seating exploration — Plate 12",
+            caption: "Florelia — Plate 12.",
+            aspectRatio: "4/5",
+            type: "perspective",
+            span: "col-span-4"
+          },
+          {
+            id: "img-03-13",
+            url: "/florelia/11.jpeg",
+            alt: "Florelia seating exploration — Plate 13",
+            caption: "Florelia — Plate 13.",
+            aspectRatio: "4/5",
+            type: "perspective",
+            span: "col-span-4"
+          },
+          {
+            id: "img-03-14",
+            url: "/florelia/12.jpeg",
+            alt: "Florelia seating exploration — Plate 14",
+            caption: "Florelia — Plate 14.",
+            aspectRatio: "4/5",
+            type: "perspective",
+            span: "col-span-4"
+          },
+          {
+            id: "img-03-15",
+            url: "/florelia/13.jpeg",
+            alt: "Florelia seating exploration — Plate 15",
+            caption: "Florelia — Plate 15.",
+            aspectRatio: "4/5",
+            type: "perspective",
+            span: "col-span-4"
+          },
+          {
+            id: "img-03-16",
+            url: "/florelia/14.jpeg",
+            alt: "Florelia seating exploration — Plate 16",
+            caption: "Florelia — Plate 16.",
+            aspectRatio: "4/5",
+            type: "perspective",
+            span: "col-span-4"
+          },
+          {
+            id: "img-03-17",
+            url: "/florelia/15.jpeg",
+            alt: "Florelia seating exploration — Plate 17",
+            caption: "Florelia — Plate 17.",
+            aspectRatio: "4/5",
+            type: "perspective",
+            span: "col-span-4"
+          },
+          {
+            id: "img-03-18",
+            url: "/florelia/16.jpeg",
+            alt: "Florelia seating exploration — Plate 18",
+            caption: "Florelia — Plate 18.",
+            aspectRatio: "4/5",
+            type: "perspective",
+            span: "col-span-4"
+          },
+          {
+            id: "img-03-19",
+            url: "/florelia/17.jpeg",
+            alt: "Florelia seating exploration — Plate 19",
+            caption: "Florelia — Plate 19.",
+            aspectRatio: "4/5",
+            type: "perspective",
+            span: "col-span-4"
+          },
+          {
+            id: "img-03-20",
+            url: "/florelia/18.jpeg",
+            alt: "Florelia seating exploration — Plate 20",
+            caption: "Florelia — Plate 20.",
+            aspectRatio: "4/5",
+            type: "perspective",
+            span: "col-span-4"
+          },
+          {
+            id: "img-03-21",
+            url: "/florelia/19.jpeg",
+            alt: "Florelia seating exploration — Plate 21",
+            caption: "Florelia — Plate 21.",
+            aspectRatio: "4/5",
+            type: "perspective",
+            span: "col-span-4"
+          }
+        ]
+      },
+      {
+        id: "sec-03-02-features",
+        number: "02",
+        eyebrow: "FEATURES",
+        title: "Features",
+        description: "Key structural, ergonomic, and tactile features defining the Florelia seating collection.",
+        images: [
+          {
+            id: "img-03-feat-01",
+            url: "/florelia/features.jpg",
+            alt: "Florelia seating features overview",
+            caption: "Features — Design highlights and ergonomic detailing.",
+            aspectRatio: "3/2",
+            type: "detail-material",
+            span: "col-span-6"
+          },
+          {
+            id: "img-03-feat-02",
+            url: "/florelia/image.png",
+            alt: "Florelia seating feature detail",
+            caption: "Features — Material and structural integration.",
+            aspectRatio: "3/2",
+            type: "detail-material",
+            span: "col-span-6"
+          }
+        ]
+      },
+      {
+        id: "sec-03-03-technical-drawings",
+        number: "03",
+        eyebrow: "TECHNICAL DRAWINGS",
+        title: "Technical Drawings",
+        description: "Dimensioned orthographic views and construction drawings for the Florelia chair iterations.",
+        images: [
+          {
+            id: "img-03-td-01",
+            url: "/florelia/Chair 1_page-0001.jpg",
+            alt: "Technical drawing for Florelia Chair 1",
+            caption: "Technical Drawing — Chair 01.",
+            aspectRatio: "3/2",
+            type: "axonometric-plan",
+            span: "col-span-6"
+          },
+          {
+            id: "img-03-td-02",
+            url: "/florelia/CHAIR2_page-0001.jpg",
+            alt: "Technical drawing for Florelia Chair 2",
+            caption: "Technical Drawing — Chair 02.",
+            aspectRatio: "3/2",
+            type: "axonometric-plan",
+            span: "col-span-6"
+          }
+        ]
+      },
+      {
+        id: "sec-03-04-final-products",
+        number: "04",
+        eyebrow: "FINAL PRODUCTS",
+        title: "Final Products",
+        description: "Finished physical prototypes of the Florelia seating pieces.",
+        images: [
+          {
+            id: "img-03-fp-01",
+            url: "/florelia/WhatsApp Image 2026-12-17 at 15.51.39 (5).jpeg",
+            alt: "Florelia final product view 01",
+            caption: "Final Product — Chair 01.",
+            aspectRatio: "4/5",
+            type: "perspective",
+            span: "col-span-4"
+          },
+          {
+            id: "img-03-fp-02",
+            url: "/florelia/WhatsApp Image 2026-12-17 at 15.51.39 (12).jpeg",
+            alt: "Florelia final product view 02",
+            caption: "Final Product — Chair 02.",
+            aspectRatio: "4/5",
+            type: "perspective",
+            span: "col-span-4"
+          }
+        ]
       }
     ]
   },
@@ -382,66 +1358,66 @@ export const projectsData: Project[] = [
     softwareUsed: ["AutoCAD", "SketchUp", "Enscape", "Adobe Photoshop"],
     coverImage: {
       id: "img-04-cover",
-      url: "/projects/pratapnagar-railway-shed/cover.jpg",
-      alt: "Pratapnagar Railway Shed - Soaring industrial roof trusses and floating mezzanine",
-      caption: "Central hall of the Pratapnagar Railway Shed featuring restored iron trusses and floating steel mezzanines.",
-      aspectRatio: "16/9",
+      url: "/pratap/0.jpg",
+      alt: "Pratapnagar Railway Shed — Cover",
+      caption: "Pratapnagar Railway Shed — Adaptive reuse and heritage documentation.",
+      aspectRatio: "4/3",
       type: "hero"
     },
     images: [
       {
         id: "img-04-01",
-        url: "/projects/pratapnagar-railway-shed/01-main-avenue.jpg",
-        alt: "Main central avenue following historic railway tracks",
-        caption: "Main central avenue framed by brick arches and soaring skylights overhead.",
-        aspectRatio: "16/9",
+        url: "/pratap/1.jpg",
+        alt: "Pratapnagar Railway Shed — Plate 01",
+        caption: "Pratapnagar Railway Shed — Plate 01.",
+        aspectRatio: "4/3",
         type: "spatial-wide",
-        span: "col-span-12"
+        span: "col-span-4"
       },
       {
         id: "img-04-02",
-        url: "/projects/pratapnagar-railway-shed/02-timber-pod.jpg",
-        alt: "Freestanding birch plywood exhibition pod inside brick hall",
-        caption: "Intervention detail: demountable birch plywood pavilion pod functioning as a design gallery.",
-        aspectRatio: "4/5",
+        url: "/pratap/2.jpg",
+        alt: "Pratapnagar Railway Shed — Plate 02",
+        caption: "Pratapnagar Railway Shed — Plate 02.",
+        aspectRatio: "4/3",
         type: "perspective",
-        span: "col-span-6"
+        span: "col-span-4"
       },
       {
         id: "img-04-03",
-        url: "/projects/pratapnagar-railway-shed/03-truss-detail.jpg",
-        alt: "Close-up of restored riveted steel roof truss and skylight glass",
-        caption: "Heritage detail: restored 1920s riveted steel truss bathed in diffused clerestory sunlight.",
-        aspectRatio: "4/5",
+        url: "/pratap/3.jpg",
+        alt: "Pratapnagar Railway Shed — Plate 03",
+        caption: "Pratapnagar Railway Shed — Plate 03.",
+        aspectRatio: "4/3",
         type: "detail-material",
-        span: "col-span-6"
+        span: "col-span-4"
       },
       {
         id: "img-04-04",
-        url: "/projects/pratapnagar-railway-shed/04-mezzanine-deck.jpg",
-        alt: "Perspective from floating steel mezzanine looking down at exhibition floor",
-        caption: "Elevated view from the perforated steel mezzanine overlooking ground floor workshops.",
-        aspectRatio: "16/9",
+        url: "/pratap/3.1.jpg",
+        alt: "Pratapnagar Railway Shed — Plate 04",
+        caption: "Pratapnagar Railway Shed — Plate 04.",
+        aspectRatio: "4/5",
         type: "spatial-wide",
-        span: "col-span-12"
+        span: "col-span-4"
       },
       {
         id: "img-04-05",
-        url: "/projects/pratapnagar-railway-shed/05-lighting-dusk.jpg",
-        alt: "Atmospheric evening illumination showing linear downlights in brick arches",
-        caption: "Evening lighting scheme: warm 2700K spotlights highlighting historic masonry textures.",
-        aspectRatio: "1/1",
-        type: "lighting-study",
-        span: "col-span-6"
+        url: "/pratap/4.jpg",
+        alt: "Pratapnagar Railway Shed — Plate 05",
+        caption: "Pratapnagar Railway Shed — Plate 05.",
+        aspectRatio: "4/5",
+        type: "perspective",
+        span: "col-span-4"
       },
       {
         id: "img-04-06",
-        url: "/projects/pratapnagar-railway-shed/06-master-section.jpg",
-        alt: "Architectural section diagram of shed and mezzanine levels",
-        caption: "Transverse section diagram showing vertical clearance and mezzanine structural integration.",
-        aspectRatio: "1/1",
-        type: "axonometric-plan",
-        span: "col-span-6"
+        url: "/pratap/5.jpg",
+        alt: "Pratapnagar Railway Shed — Plate 06",
+        caption: "Pratapnagar Railway Shed — Plate 06.",
+        aspectRatio: "4/5",
+        type: "detail-material",
+        span: "col-span-4"
       }
     ]
   },
@@ -483,75 +1459,284 @@ export const projectsData: Project[] = [
     softwareUsed: ["AutoCAD", "SketchUp", "Enscape", "Adobe Photoshop"],
     coverImage: {
       id: "img-05-cover",
-      url: "/projects/copper-bell-art/cover.jpg",
-      alt: "Copper Bell Art - Suspended copper bell installation above dining salon",
-      caption: "Double-height dining pavilion framed by hundreds of hand-beaten copper bells catching warm evening light.",
-      aspectRatio: "16/9",
+      url: "/copper/1.jpg",
+      alt: "Copper Bell Art — Cover",
+      caption: "Copper Bell Art — Handcrafted copper bell installation.",
+      aspectRatio: "4/5",
       type: "hero"
     },
     images: [
       {
         id: "img-05-01",
-        url: "/projects/copper-bell-art/01-bell-canopy.jpg",
-        alt: "Wide shot of copper bell canopy glowing in warm ambient light",
-        caption: "Overhead perspective showing the undulating canopy of hand-beaten copper bells.",
-        aspectRatio: "16/9",
+        url: "/copper/2.jpg",
+        alt: "Copper Bell Art — Plate 01",
+        caption: "Copper Bell Art — Plate 01.",
+        aspectRatio: "4/3",
         type: "spatial-wide",
-        span: "col-span-12"
+        span: "col-span-4"
       },
       {
         id: "img-05-02",
-        url: "/projects/copper-bell-art/02-bell-macro.jpg",
-        alt: "Close-up macro of hand-beaten copper texture and brass clapper",
-        caption: "Craft detail: hand-hammered copper surface texture showing subtle metallic patinas.",
+        url: "/copper/3.jpg",
+        alt: "Copper Bell Art — Plate 02",
+        caption: "Copper Bell Art — Plate 02.",
         aspectRatio: "4/5",
         type: "detail-material",
-        span: "col-span-6"
+        span: "col-span-4"
       },
       {
         id: "img-05-03",
-        url: "/projects/copper-bell-art/03-dining-booth.jpg",
-        alt: "Intimate dining booth under copper bell installation",
-        caption: "Dining booth setting enveloped in soft acoustic quietude and warm directional spotlighting.",
-        aspectRatio: "4/5",
+        url: "/copper/4.jpg",
+        alt: "Copper Bell Art — Plate 03",
+        caption: "Copper Bell Art — Plate 03.",
+        aspectRatio: "4/3",
         type: "perspective",
-        span: "col-span-6"
+        span: "col-span-4"
       },
       {
         id: "img-05-04",
-        url: "/projects/copper-bell-art/04-mezzanine-view.jpg",
-        alt: "View from mezzanine looking down at glowing copper canopy",
-        caption: "Mezzanine vista: looking down through the floating metal canopy onto ground floor tables.",
-        aspectRatio: "16/9",
-        type: "spatial-wide",
-        span: "col-span-12"
+        url: "/copper/5.jpg",
+        alt: "Copper Bell Art — Plate 04",
+        caption: "Copper Bell Art — Plate 04.",
+        aspectRatio: "4/5",
+        type: "detail-material",
+        span: "col-span-4"
       },
       {
         id: "img-05-05",
-        url: "/projects/copper-bell-art/05-artisan-craft.jpg",
-        alt: "Artisan hammering copper bell in traditional workshop",
-        caption: "Heritage connection: working directly with traditional bell-makers in Gujarat.",
-        aspectRatio: "1/1",
-        type: "detail-material",
+        url: "/copper/6.jpg",
+        alt: "Copper Bell Art — Plate 05",
+        caption: "Copper Bell Art — Plate 05.",
+        aspectRatio: "4/3",
+        type: "spatial-wide",
         span: "col-span-4"
       },
       {
         id: "img-05-06",
-        url: "/projects/copper-bell-art/06-lighting-reflections.jpg",
-        alt: "Light reflections bouncing off copper surfaces onto plaster wall",
-        caption: "Atmospheric study: warm optical reflections dancing across dark plaster walls.",
-        aspectRatio: "1/1",
-        type: "lighting-study",
+        url: "/copper/7.jpg",
+        alt: "Copper Bell Art — Plate 06",
+        caption: "Copper Bell Art — Plate 06.",
+        aspectRatio: "4/5",
+        type: "detail-material",
         span: "col-span-4"
       },
       {
         id: "img-05-07",
-        url: "/projects/copper-bell-art/07-installation-grid.jpg",
-        alt: "Reflected ceiling plan showing suspension points and light fixtures",
-        caption: "Reflected ceiling plan detailing structural wire anchors and fiber-optic light points.",
-        aspectRatio: "1/1",
-        type: "axonometric-plan",
+        url: "/copper/8.jpg",
+        alt: "Copper Bell Art — Plate 07",
+        caption: "Copper Bell Art — Plate 07.",
+        aspectRatio: "4/5",
+        type: "perspective",
         span: "col-span-4"
+      },
+      {
+        id: "img-05-08",
+        url: "/copper/9.jpg",
+        alt: "Copper Bell Art — Plate 08",
+        caption: "Copper Bell Art — Plate 08.",
+        aspectRatio: "4/3",
+        type: "spatial-wide",
+        span: "col-span-4"
+      },
+      {
+        id: "img-05-09",
+        url: "/copper/10.jpg",
+        alt: "Copper Bell Art — Plate 09",
+        caption: "Copper Bell Art — Plate 09.",
+        aspectRatio: "4/5",
+        type: "detail-material",
+        span: "col-span-4"
+      },
+      {
+        id: "img-05-10",
+        url: "/copper/11.jpg",
+        alt: "Copper Bell Art — Plate 10",
+        caption: "Copper Bell Art — Plate 10.",
+        aspectRatio: "4/3",
+        type: "spatial-wide",
+        span: "col-span-6"
+      },
+      {
+        id: "img-05-11",
+        url: "/copper/IMG-20251111-WA0375.jpg",
+        alt: "Copper Bell Art — Plate 11",
+        caption: "Copper Bell Art — Plate 11.",
+        aspectRatio: "4/3",
+        type: "perspective",
+        span: "col-span-6"
+      }
+    ],
+    gallerySections: [
+      {
+        id: "sec-05-01-installation",
+        number: "01",
+        eyebrow: "INSTALLATION & CRAFT",
+        title: "Copper Bell Installation",
+        description: "Sequential visual documentation of the handcrafted copper bell installation, workshop craft, and spatial arrangement.",
+        images: [
+          {
+            id: "img-05-01",
+            url: "/copper/2.jpg",
+            alt: "Copper Bell Art — Plate 01",
+            caption: "Copper Bell Art — Plate 01.",
+            aspectRatio: "4/3",
+            type: "spatial-wide",
+            span: "col-span-4"
+          },
+          {
+            id: "img-05-02",
+            url: "/copper/3.jpg",
+            alt: "Copper Bell Art — Plate 02",
+            caption: "Copper Bell Art — Plate 02.",
+            aspectRatio: "4/5",
+            type: "detail-material",
+            span: "col-span-4"
+          },
+          {
+            id: "img-05-03",
+            url: "/copper/4.jpg",
+            alt: "Copper Bell Art — Plate 03",
+            caption: "Copper Bell Art — Plate 03.",
+            aspectRatio: "4/3",
+            type: "perspective",
+            span: "col-span-4"
+          },
+          {
+            id: "img-05-04",
+            url: "/copper/5.jpg",
+            alt: "Copper Bell Art — Plate 04",
+            caption: "Copper Bell Art — Plate 04.",
+            aspectRatio: "4/5",
+            type: "detail-material",
+            span: "col-span-4"
+          },
+          {
+            id: "img-05-05",
+            url: "/copper/6.jpg",
+            alt: "Copper Bell Art — Plate 05",
+            caption: "Copper Bell Art — Plate 05.",
+            aspectRatio: "4/3",
+            type: "spatial-wide",
+            span: "col-span-4"
+          },
+          {
+            id: "img-05-06",
+            url: "/copper/7.jpg",
+            alt: "Copper Bell Art — Plate 06",
+            caption: "Copper Bell Art — Plate 06.",
+            aspectRatio: "4/5",
+            type: "detail-material",
+            span: "col-span-4"
+          },
+          {
+            id: "img-05-07",
+            url: "/copper/8.jpg",
+            alt: "Copper Bell Art — Plate 07",
+            caption: "Copper Bell Art — Plate 07.",
+            aspectRatio: "4/5",
+            type: "perspective",
+            span: "col-span-4"
+          },
+          {
+            id: "img-05-08",
+            url: "/copper/9.jpg",
+            alt: "Copper Bell Art — Plate 08",
+            caption: "Copper Bell Art — Plate 08.",
+            aspectRatio: "4/3",
+            type: "spatial-wide",
+            span: "col-span-4"
+          },
+          {
+            id: "img-05-09",
+            url: "/copper/10.jpg",
+            alt: "Copper Bell Art — Plate 09",
+            caption: "Copper Bell Art — Plate 09.",
+            aspectRatio: "4/5",
+            type: "detail-material",
+            span: "col-span-4"
+          },
+          {
+            id: "img-05-10",
+            url: "/copper/11.jpg",
+            alt: "Copper Bell Art — Plate 10",
+            caption: "Copper Bell Art — Plate 10.",
+            aspectRatio: "4/3",
+            type: "spatial-wide",
+            span: "col-span-6"
+          },
+          {
+            id: "img-05-11",
+            url: "/copper/IMG-20251111-WA0375.jpg",
+            alt: "Copper Bell Art — Plate 11",
+            caption: "Copper Bell Art — Plate 11.",
+            aspectRatio: "4/3",
+            type: "perspective",
+            span: "col-span-6"
+          }
+        ]
+      },
+      {
+        id: "sec-05-02-miscellaneous",
+        number: "02",
+        eyebrow: "MISCELLANEOUS",
+        title: "Miscellaneous",
+        description: "Additional process snapshots, material studies, and site details from the Copper Bell Art exploration.",
+        images: [
+          {
+            id: "img-05-misc-01",
+            url: "/copper/WhatsApp Image 2026-12-18 at 16.25.20.jpeg",
+            alt: "Copper Bell Art — Miscellaneous 01",
+            caption: "Miscellaneous — Study 01.",
+            aspectRatio: "4/5",
+            type: "detail-material",
+            span: "col-span-4"
+          },
+          {
+            id: "img-05-misc-02",
+            url: "/copper/WhatsApp Image 2026-12-18 at 16.25.20 (1).jpeg",
+            alt: "Copper Bell Art — Miscellaneous 02",
+            caption: "Miscellaneous — Study 02.",
+            aspectRatio: "4/5",
+            type: "detail-material",
+            span: "col-span-4"
+          },
+          {
+            id: "img-05-misc-03",
+            url: "/copper/WhatsApp Image 2026-12-18 at 16.25.21.jpeg",
+            alt: "Copper Bell Art — Miscellaneous 03",
+            caption: "Miscellaneous — Study 03.",
+            aspectRatio: "4/5",
+            type: "detail-material",
+            span: "col-span-4"
+          },
+          {
+            id: "img-05-misc-04",
+            url: "/copper/WhatsApp Image 2026-12-18 at 16.25.21 (1).jpeg",
+            alt: "Copper Bell Art — Miscellaneous 04",
+            caption: "Miscellaneous — Study 04.",
+            aspectRatio: "4/5",
+            type: "detail-material",
+            span: "col-span-4"
+          },
+          {
+            id: "img-05-misc-05",
+            url: "/copper/WhatsApp Image 2026-12-18 at 16.25.22.jpeg",
+            alt: "Copper Bell Art — Miscellaneous 05",
+            caption: "Miscellaneous — Study 05.",
+            aspectRatio: "4/5",
+            type: "detail-material",
+            span: "col-span-4"
+          },
+          {
+            id: "img-05-misc-06",
+            url: "/copper/WhatsApp Image 2026-12-18 at 16.25.22 (1).jpeg",
+            alt: "Copper Bell Art — Miscellaneous 06",
+            caption: "Miscellaneous — Study 06.",
+            aspectRatio: "4/5",
+            type: "detail-material",
+            span: "col-span-4"
+          }
+        ]
       }
     ]
   }

@@ -56,10 +56,10 @@ export default function ArchitecturalImage({
   const hasValidRealImage = src && !imageError && !src.includes("placeholder");
 
   return (
-    <figure className={cn("group relative w-full overflow-hidden bg-[#F2EFEB]", className)}>
+    <figure className={cn("group relative w-full", className)}>
       <div
         className={cn(
-          "relative w-full overflow-hidden border border-[#E5E1D7] transition-all duration-700",
+          "relative w-full overflow-hidden rounded-xl border border-[#E5E1D7] bg-[#F2EFEB] transition-all duration-700",
           aspectClassMap[aspectRatio] || "aspect-[16/9]"
         )}
       >
@@ -149,11 +149,8 @@ export default function ArchitecturalImage({
 
       {/* Optional Editorial Caption underneath */}
       {caption && showOverlayInfo && (
-        <figcaption className="mt-2.5 flex items-baseline justify-between gap-4 px-1 text-xs text-[#686660] font-sans">
+        <figcaption className="mt-2.5 px-1 text-xs sm:text-[13px] text-[#686660] font-sans">
           <p className="leading-relaxed">{caption}</p>
-          <span className="shrink-0 font-mono text-[10px] text-[#8E8B83] uppercase tracking-wider">
-            {aspectRatio}
-          </span>
         </figcaption>
       )}
     </figure>

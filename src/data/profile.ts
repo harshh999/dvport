@@ -97,18 +97,11 @@ export const profileData: DesignerProfile = {
       description: "Precision 3D spatial massing, custom millwork modeling, architectural detailing, and client presentations."
     },
     {
-      name: "Enscape",
+      name: "Vectorworks",
       level: "Primary",
-      category: "Real-time Visualization",
+      category: "2D Drafting, 3D Modelling & Documentation",
       proficiency: 90,
-      description: "Real-time photorealistic visualization, daylighting simulation, materiality testing, and immersive walkthroughs."
-    },
-    {
-      name: "Adobe Photoshop",
-      level: "Working knowledge",
-      category: "Presentation & Post-production",
-      proficiency: 80,
-      description: "Post-rendering mood creation, conceptual moodboarding, texture mapping, and presentation boards."
+      description: "2D architectural drafting, 3D spatial modelling, and comprehensive construction documentation."
     }
   ],
   contact: {
