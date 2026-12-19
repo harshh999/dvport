@@ -73,7 +73,7 @@ export default function ProjectsShowcase() {
                   >
                     <Link
                       href={`/projects/${project.slug}`}
-                      className="block relative overflow-hidden focus:outline-hidden"
+                      className="block relative overflow-hidden rounded-xl focus:outline-hidden"
                       tabIndex={0}
                     >
                       <ArchitecturalImage
@@ -84,6 +84,8 @@ export default function ProjectsShowcase() {
                         type={project.coverImage.type}
                         projectNumber={project.number}
                         projectTitle={project.title}
+                        showOverlayInfo={false}
+                        enableLightbox={false}
                         className="transition-transform duration-700 ease-out group-hover:scale-[1.01]"
                       />
                     </Link>
@@ -124,23 +126,6 @@ export default function ProjectsShowcase() {
                     <p className="text-sm sm:text-base text-[#686660] font-sans leading-relaxed">
                       {project.summary}
                     </p>
-
-                    {/* Materials Tag List */}
-                    <div className="space-y-2 pt-1">
-                      <span className="font-mono text-[10px] uppercase tracking-widest text-[#8E8B83]">
-                        PRIMARY MATERIALITY:
-                      </span>
-                      <div className="flex flex-wrap gap-1.5">
-                        {project.materials.slice(0, 3).map((mat, mIdx) => (
-                          <span
-                            key={mIdx}
-                            className="px-2.5 py-1 text-xs font-sans bg-[#F5F2EB] border border-[#E5E1D7] text-[#686660]"
-                          >
-                            {mat.name}
-                          </span>
-                        ))}
-                      </div>
-                    </div>
 
                     {/* View Case Study CTA Link */}
                     <div className="pt-4">

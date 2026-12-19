@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from "react";
 import Link from "next/link";
-import { usePathname, useRouter } from "next/navigation";
+import { usePathname } from "next/navigation";
 import { Menu, X, ArrowUpRight } from "lucide-react";
 import { cn } from "@/lib/utils";
 
@@ -16,7 +16,6 @@ const navItems = [
 
 export default function Navbar() {
   const pathname = usePathname();
-  const router = useRouter();
   const [scrolled, setScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [activeSection, setActiveSection] = useState<string>("home");
@@ -64,15 +63,15 @@ export default function Navbar() {
     return () => observer.disconnect();
   }, [pathname]);
 
-  // Handle smooth scroll navigation
+  // Handle smooth scroll navigation on home page; let <Link> handle cross-page navigation in 1 click
   const handleNavClick = (
     e: React.MouseEvent<HTMLAnchorElement>,
     target: string
   ) => {
+    setMobileMenuOpen(false);
+
     if (pathname === "/") {
       e.preventDefault();
-      setMobileMenuOpen(false);
-
       const element = document.getElementById(target);
       if (element) {
         const navbarOffset = 100;
@@ -88,9 +87,6 @@ export default function Navbar() {
 
         setActiveSection(target);
       }
-    } else {
-      setMobileMenuOpen(false);
-      router.push(`/#${target}`);
     }
   };
 
@@ -104,7 +100,7 @@ export default function Navbar() {
       >
         <div className="max-w-7xl mx-auto flex items-center justify-between pointer-events-auto">
           {/* Logo / Designer Monogram */}
-          <a
+          <Link
             href="/#home"
             onClick={(e) => handleNavClick(e, "home")}
             className={cn(
@@ -120,7 +116,7 @@ export default function Navbar() {
             <span className="hidden sm:inline-block font-mono text-[10px] tracking-widest text-[#8E8B83] uppercase border-l border-[#E5E1D7] pl-3">
               Interior Design
             </span>
-          </a>
+          </Link>
 
           {/* Desktop Floating Navigation */}
           <nav
@@ -138,7 +134,7 @@ export default function Navbar() {
                   : false;
 
               return (
-                <a
+                <Link
                   key={item.name}
                   href={`/#${item.target}`}
                   onClick={(e) => handleNavClick(e, item.target)}
@@ -150,14 +146,14 @@ export default function Navbar() {
                   )}
                 >
                   {item.name}
-                </a>
+                </Link>
               );
             })}
           </nav>
 
           {/* Right Action: Availability pill / CTA */}
           <div className="hidden lg:flex items-center gap-3">
-            <a
+            <Link
               href="/#contact"
               onClick={(e) => handleNavClick(e, "contact")}
               className={cn(
@@ -170,7 +166,7 @@ export default function Navbar() {
               <span className="w-1.5 h-1.5 rounded-full bg-emerald-600 animate-pulse" />
               <span>Get in touch</span>
               <ArrowUpRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-            </a>
+            </Link>
           </div>
 
           {/* Mobile Menu Trigger */}
@@ -205,7 +201,7 @@ export default function Navbar() {
                   : false;
 
               return (
-                <a
+                <Link
                   key={item.name}
                   href={`/#${item.target}`}
                   onClick={(e) => handleNavClick(e, item.target)}
@@ -224,7 +220,7 @@ export default function Navbar() {
                   <span className="font-mono text-xs text-[#8E8B83]">
                     {`0${idx + 1}`}
                   </span>
-                </a>
+                </Link>
               );
             })}
           </div>

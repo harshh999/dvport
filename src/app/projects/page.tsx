@@ -74,7 +74,7 @@ export default function ProjectsPage() {
                   >
                     <Link
                       href={`/projects/${project.slug}`}
-                      className="block relative overflow-hidden focus:outline-hidden"
+                      className="block relative overflow-hidden rounded-xl focus:outline-hidden"
                     >
                       <ArchitecturalImage
                         src={project.coverImage.url}
@@ -84,6 +84,8 @@ export default function ProjectsPage() {
                         type={project.coverImage.type}
                         projectNumber={project.number}
                         projectTitle={project.title}
+                        showOverlayInfo={false}
+                        enableLightbox={false}
                         className="transition-transform duration-700 ease-out group-hover:scale-[1.01]"
                       />
                     </Link>

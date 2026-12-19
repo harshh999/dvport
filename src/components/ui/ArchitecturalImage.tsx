@@ -4,6 +4,7 @@ import { useState } from "react";
 import Image from "next/image";
 import { cn } from "@/lib/utils";
 import { Maximize2, Compass, Layers, Frame } from "lucide-react";
+import ImageLightbox from "@/components/ui/ImageLightbox";
 
 interface ArchitecturalImageProps {
   src?: string;
@@ -16,6 +17,7 @@ interface ArchitecturalImageProps {
   priority?: boolean;
   className?: string;
   showOverlayInfo?: boolean;
+  enableLightbox?: boolean;
 }
 
 export default function ArchitecturalImage({
@@ -29,9 +31,11 @@ export default function ArchitecturalImage({
   priority = false,
   className,
   showOverlayInfo = true,
+  enableLightbox = true,
 }: ArchitecturalImageProps) {
   const [imageError, setImageError] = useState(false);
   const [isLoaded, setIsLoaded] = useState(false);
+  const [lightboxOpen, setLightboxOpen] = useState(false);
 
   // Aspect ratio class mapping
   const aspectClassMap = {
@@ -55,14 +59,21 @@ export default function ArchitecturalImage({
 
   const hasValidRealImage = src && !imageError && !src.includes("placeholder");
 
+  const canOpenLightbox = Boolean(hasValidRealImage && enableLightbox);
+
   return (
-    <figure className={cn("group relative w-full", className)}>
-      <div
-        className={cn(
-          "relative w-full overflow-hidden rounded-xl border border-[#E5E1D7] bg-[#F2EFEB] transition-all duration-700",
-          aspectClassMap[aspectRatio] || "aspect-[16/9]"
-        )}
-      >
+    <>
+      <figure className={cn("group relative w-full", className)}>
+        <div
+          onClick={() => {
+            if (canOpenLightbox) setLightboxOpen(true);
+          }}
+          className={cn(
+            "relative w-full overflow-hidden rounded-xl border border-[#E5E1D7] bg-[#F2EFEB] transition-all duration-700",
+            aspectClassMap[aspectRatio] || "aspect-[16/9]",
+            canOpenLightbox && "cursor-zoom-in"
+          )}
+        >
         {/* If a real valid image exists */}
         {hasValidRealImage ? (
           <>
@@ -154,5 +165,16 @@ export default function ArchitecturalImage({
         </figcaption>
       )}
     </figure>
+
+    {hasValidRealImage && src && (
+      <ImageLightbox
+        src={src}
+        alt={alt}
+        caption={showOverlayInfo ? caption : undefined}
+        isOpen={lightboxOpen}
+        onClose={() => setLightboxOpen(false)}
+      />
+    )}
+    </>
   );
 }

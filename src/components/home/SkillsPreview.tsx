@@ -80,10 +80,6 @@ export default function SkillsPreview() {
                       {sw.level.toUpperCase()}
                     </span>
                   </div>
-
-                  <p className="text-xs font-sans text-[#686660] pt-1 pl-7 sm:pl-9">
-                    {sw.category}
-                  </p>
                 </div>
               ))}
             </div>

@@ -169,7 +169,7 @@ export const projectsData: Project[] = [
       id: "img-01-cover",
       url: "/Thesis/cover.png",
       alt: "Restructuring Waiting in Government OPDs Through a Seating System - Cover",
-      caption: "Restructuring Waiting in Government OPDs Through a Seating System — modular seating intervention.",
+      caption: "Restructuring Waiting in Government OPDs Through a Seating System",
       aspectRatio: "16/9",
       type: "hero"
     },
@@ -268,7 +268,7 @@ export const projectsData: Project[] = [
             id: "img-01-cover",
             url: "/Thesis/cover.png",
             alt: "Restructuring Waiting in Government OPDs Through a Seating System - Cover",
-            caption: "Restructuring Waiting in Government OPDs Through a Seating System — modular seating intervention.",
+            caption: "Restructuring Waiting in Government OPDs Through a Seating System",
             aspectRatio: "16/9",
             type: "hero",
             span: "col-span-12"
@@ -348,8 +348,8 @@ export const projectsData: Project[] = [
           {
             id: "img-01-07",
             url: "/Thesis/uc1.jpg",
-            alt: "Observed patient posture strain on existing hospital waiting bench 01.",
-            caption: "Observed Discomfort 01 — Inadequate back and armrest support during extended OPD waiting.",
+            alt: "Observation 1 - inadequate back and armrest support for the child while waiting",
+            caption: "Observation 1 - inadequate back and armrest support for the child while waiting",
             aspectRatio: "4/5",
             type: "perspective",
             span: "col-span-4"
@@ -357,8 +357,8 @@ export const projectsData: Project[] = [
           {
             id: "img-01-08",
             url: "/Thesis/uc2.jpg",
-            alt: "Observed patient posture strain on existing hospital waiting bench 02.",
-            caption: "Observed Discomfort 02 — Awkward seating posture and lack of personal space definition.",
+            alt: "Observation 2 — Awkward seating posture and lack of personal space definition. Dustbin placed exactly beside seating.",
+            caption: "Observation 2 — Awkward seating posture and lack of personal space definition. Dustbin placed exactly beside seating.",
             aspectRatio: "4/5",
             type: "perspective",
             span: "col-span-4"
@@ -439,7 +439,7 @@ export const projectsData: Project[] = [
             id: "img-01-14",
             url: "/Thesis/19.png",
             alt: "Technical drawing sheet 01 — Modular OPD seating dimensions and orthographic views",
-            caption: "Technical Drawing Sheet 01 — Orthographic plans, elevations, and primary dimensions.",
+            caption: "",
             aspectRatio: "3/2",
             type: "axonometric-plan",
             span: "col-span-12"
@@ -448,7 +448,7 @@ export const projectsData: Project[] = [
             id: "img-01-15",
             url: "/Thesis/20.png",
             alt: "Technical drawing sheet 02 — Modular beam and seating assembly details",
-            caption: "Technical Drawing Sheet 02 — Structural beam mounting, frame detailing, and section views.",
+            caption: "",
             aspectRatio: "3/2",
             type: "axonometric-plan",
             span: "col-span-12"
@@ -457,7 +457,7 @@ export const projectsData: Project[] = [
             id: "img-01-16",
             url: "/Thesis/21.png",
             alt: "Technical drawing sheet 03 — Component specifications and modular configurations",
-            caption: "Technical Drawing Sheet 03 — Component joinery, armrest mechanism, and modular layout specifications.",
+            caption: "",
             aspectRatio: "3/2",
             type: "axonometric-plan",
             span: "col-span-12"
@@ -547,8 +547,8 @@ export const projectsData: Project[] = [
           {
             id: "img-01-21",
             url: "/Thesis/seatproduction.png",
-            alt: "Seat production and manufacturing process stages",
-            caption: "Manufacturing Process — Frame fabrication, polypropylene injection moulding, and modular assembly.",
+            alt: "Model Making Process",
+            caption: "Model Making Process",
             aspectRatio: "21/9",
             type: "detail-material",
             span: "col-span-8"
@@ -556,8 +556,8 @@ export const projectsData: Project[] = [
           {
             id: "img-01-22",
             url: "/Thesis/modelmaking.png",
-            alt: "Physical model making process",
-            caption: "Model Making Process — Fabricating and assembling the scaled physical study model.",
+            alt: "Model Making Process",
+            caption: "Model Making Process",
             aspectRatio: "4/3",
             type: "millwork-joinery",
             span: "col-span-4"
@@ -623,8 +623,8 @@ export const projectsData: Project[] = [
     coverImage: {
       id: "img-02-cover",
       url: "/kitchen/kitchen_cover.png",
-      alt: "Residential Kitchen - Cover visualization",
-      caption: "Residential Kitchen — Proposed culinary space and millwork visualization.",
+      alt: "Residential Kitchen",
+      caption: "Residential Kitchen",
       aspectRatio: "16/9",
       type: "hero"
     },
@@ -750,7 +750,7 @@ export const projectsData: Project[] = [
             id: "img-02-wd-01",
             url: "/kitchen/Drawings/Plan_1.jpg",
             alt: "Residential kitchen working drawing Plan 1",
-            caption: "Working Drawing — Plan 01.",
+            caption: "",
             aspectRatio: "3/2",
             type: "axonometric-plan",
             span: "col-span-4"
@@ -759,7 +759,7 @@ export const projectsData: Project[] = [
             id: "img-02-wd-02",
             url: "/kitchen/Drawings/Plan_2.jpg",
             alt: "Residential kitchen working drawing Plan 2",
-            caption: "Working Drawing — Plan 02.",
+            caption: "",
             aspectRatio: "3/2",
             type: "axonometric-plan",
             span: "col-span-4"
@@ -768,7 +768,7 @@ export const projectsData: Project[] = [
             id: "img-02-wd-03",
             url: "/kitchen/Drawings/Plan_3.jpg",
             alt: "Residential kitchen working drawing Plan 3",
-            caption: "Working Drawing — Plan 03.",
+            caption: "",
             aspectRatio: "3/2",
             type: "axonometric-plan",
             span: "col-span-4"
@@ -777,7 +777,7 @@ export const projectsData: Project[] = [
             id: "img-02-wd-04",
             url: "/kitchen/Drawings/Detail_1.jpg",
             alt: "Residential kitchen working drawing Detail 1",
-            caption: "Millwork Detail — Sheet 01.",
+            caption: "",
             aspectRatio: "3/2",
             type: "millwork-joinery",
             span: "col-span-4"
@@ -786,7 +786,7 @@ export const projectsData: Project[] = [
             id: "img-02-wd-05",
             url: "/kitchen/Drawings/Detail_2.jpg",
             alt: "Residential kitchen working drawing Detail 2",
-            caption: "Millwork Detail — Sheet 02.",
+            caption: "",
             aspectRatio: "3/2",
             type: "millwork-joinery",
             span: "col-span-4"
@@ -795,7 +795,7 @@ export const projectsData: Project[] = [
             id: "img-02-wd-06",
             url: "/kitchen/Drawings/Detail_3.jpg",
             alt: "Residential kitchen working drawing Detail 3",
-            caption: "Millwork Detail — Sheet 03.",
+            caption: "",
             aspectRatio: "3/2",
             type: "millwork-joinery",
             span: "col-span-4"
@@ -804,7 +804,7 @@ export const projectsData: Project[] = [
             id: "img-02-wd-07",
             url: "/kitchen/Drawings/Final_detail.jpg",
             alt: "Residential kitchen working drawing Final Detail",
-            caption: "Final Detail Sheet.",
+            caption: "",
             aspectRatio: "3/2",
             type: "millwork-joinery",
             span: "col-span-4"
@@ -851,8 +851,8 @@ export const projectsData: Project[] = [
     coverImage: {
       id: "img-03-cover",
       url: "/florelia/florelia_cover.jpg",
-      alt: "Florelia — The Art of Sitting Beautifully Cover",
-      caption: "Florelia — The Art of Sitting Beautifully.",
+      alt: "Florelia",
+      caption: "Florelia",
       aspectRatio: "4/5",
       type: "hero"
     },
@@ -1058,8 +1058,8 @@ export const projectsData: Project[] = [
           {
             id: "img-03-01",
             url: "/florelia/-1.jpeg",
-            alt: "Florelia seating exploration — Plate 01",
-            caption: "Florelia — Plate 01.",
+            alt: "Laser Cutting the metal sheet",
+            caption: "Laser Cutting the metal sheet",
             aspectRatio: "4/5",
             type: "perspective",
             span: "col-span-4"
@@ -1067,8 +1067,8 @@ export const projectsData: Project[] = [
           {
             id: "img-03-02",
             url: "/florelia/0.jpeg",
-            alt: "Florelia seating exploration — Plate 02",
-            caption: "Florelia — Plate 02.",
+            alt: "Exploration of the design",
+            caption: "Exploration of the design",
             aspectRatio: "4/5",
             type: "perspective",
             span: "col-span-4"
@@ -1076,8 +1076,8 @@ export const projectsData: Project[] = [
           {
             id: "img-03-03",
             url: "/florelia/1.jpeg",
-            alt: "Florelia seating exploration — Plate 03",
-            caption: "Florelia — Plate 03.",
+            alt: "Kit of parts",
+            caption: "Kit of parts",
             aspectRatio: "4/5",
             type: "perspective",
             span: "col-span-4"
@@ -1085,8 +1085,8 @@ export const projectsData: Project[] = [
           {
             id: "img-03-04",
             url: "/florelia/2.jpeg",
-            alt: "Florelia seating exploration — Plate 04",
-            caption: "Florelia — Plate 04.",
+            alt: "Making of the backlegs of the chair",
+            caption: "Making of the backlegs of the chair",
             aspectRatio: "4/5",
             type: "perspective",
             span: "col-span-4"
@@ -1094,8 +1094,8 @@ export const projectsData: Project[] = [
           {
             id: "img-03-05",
             url: "/florelia/3.jpeg",
-            alt: "Florelia seating exploration — Plate 05",
-            caption: "Florelia — Plate 05.",
+            alt: "Kit of parts",
+            caption: "Kit of parts",
             aspectRatio: "4/5",
             type: "perspective",
             span: "col-span-4"
@@ -1103,8 +1103,8 @@ export const projectsData: Project[] = [
           {
             id: "img-03-06",
             url: "/florelia/4.jpeg",
-            alt: "Florelia seating exploration — Plate 06",
-            caption: "Florelia — Plate 06.",
+            alt: "Assembly of the backrest to the backlegs",
+            caption: "Assembly of the backrest to the backlegs",
             aspectRatio: "4/5",
             type: "perspective",
             span: "col-span-4"
@@ -1112,8 +1112,8 @@ export const projectsData: Project[] = [
           {
             id: "img-03-07",
             url: "/florelia/5.jpeg",
-            alt: "Florelia seating exploration — Plate 07",
-            caption: "Florelia — Plate 07.",
+            alt: "Shaping",
+            caption: "Shaping",
             aspectRatio: "4/5",
             type: "perspective",
             span: "col-span-4"
@@ -1121,8 +1121,8 @@ export const projectsData: Project[] = [
           {
             id: "img-03-08",
             url: "/florelia/6.jpeg",
-            alt: "Florelia seating exploration — Plate 08",
-            caption: "Florelia — Plate 08.",
+            alt: "Assembling the front legs to the seat base",
+            caption: "Assembling the front legs to the seat base",
             aspectRatio: "4/5",
             type: "perspective",
             span: "col-span-4"
@@ -1130,8 +1130,8 @@ export const projectsData: Project[] = [
           {
             id: "img-03-09",
             url: "/florelia/7.jpeg",
-            alt: "Florelia seating exploration — Plate 09",
-            caption: "Florelia — Plate 09.",
+            alt: "Assembly",
+            caption: "Assembly",
             aspectRatio: "4/5",
             type: "perspective",
             span: "col-span-4"
@@ -1139,8 +1139,8 @@ export const projectsData: Project[] = [
           {
             id: "img-03-10",
             url: "/florelia/8.jpeg",
-            alt: "Florelia seating exploration — Plate 10",
-            caption: "Florelia — Plate 10.",
+            alt: "Assembling the chair",
+            caption: "Assembling the chair",
             aspectRatio: "16/9",
             type: "spatial-wide",
             span: "col-span-12"
@@ -1148,8 +1148,8 @@ export const projectsData: Project[] = [
           {
             id: "img-03-11",
             url: "/florelia/9.jpeg",
-            alt: "Florelia seating exploration — Plate 11",
-            caption: "Florelia — Plate 11.",
+            alt: "Assembly",
+            caption: "Assembly",
             aspectRatio: "4/5",
             type: "perspective",
             span: "col-span-4"
@@ -1157,8 +1157,8 @@ export const projectsData: Project[] = [
           {
             id: "img-03-12",
             url: "/florelia/10.jpeg",
-            alt: "Florelia seating exploration — Plate 12",
-            caption: "Florelia — Plate 12.",
+            alt: "Final touches",
+            caption: "Final touches",
             aspectRatio: "4/5",
             type: "perspective",
             span: "col-span-4"
@@ -1166,8 +1166,8 @@ export const projectsData: Project[] = [
           {
             id: "img-03-13",
             url: "/florelia/11.jpeg",
-            alt: "Florelia seating exploration — Plate 13",
-            caption: "Florelia — Plate 13.",
+            alt: "Assembled kit of parts",
+            caption: "Assembled kit of parts",
             aspectRatio: "4/5",
             type: "perspective",
             span: "col-span-4"
@@ -1175,8 +1175,8 @@ export const projectsData: Project[] = [
           {
             id: "img-03-14",
             url: "/florelia/12.jpeg",
-            alt: "Florelia seating exploration — Plate 14",
-            caption: "Florelia — Plate 14.",
+            alt: "Adding the strips to the backrest",
+            caption: "Adding the strips to the backrest",
             aspectRatio: "4/5",
             type: "perspective",
             span: "col-span-4"
@@ -1184,8 +1184,8 @@ export const projectsData: Project[] = [
           {
             id: "img-03-15",
             url: "/florelia/13.jpeg",
-            alt: "Florelia seating exploration — Plate 15",
-            caption: "Florelia — Plate 15.",
+            alt: "Touch ups",
+            caption: "Touch ups",
             aspectRatio: "4/5",
             type: "perspective",
             span: "col-span-4"
@@ -1193,8 +1193,8 @@ export const projectsData: Project[] = [
           {
             id: "img-03-16",
             url: "/florelia/14.jpeg",
-            alt: "Florelia seating exploration — Plate 16",
-            caption: "Florelia — Plate 16.",
+            alt: "Attaching the armrest",
+            caption: "Attaching the armrest",
             aspectRatio: "4/5",
             type: "perspective",
             span: "col-span-4"
@@ -1202,8 +1202,8 @@ export const projectsData: Project[] = [
           {
             id: "img-03-17",
             url: "/florelia/15.jpeg",
-            alt: "Florelia seating exploration — Plate 17",
-            caption: "Florelia — Plate 17.",
+            alt: "Final look after powder coating the chair",
+            caption: "Final look after powder coating the chair",
             aspectRatio: "4/5",
             type: "perspective",
             span: "col-span-4"
@@ -1211,8 +1211,8 @@ export const projectsData: Project[] = [
           {
             id: "img-03-18",
             url: "/florelia/16.jpeg",
-            alt: "Florelia seating exploration — Plate 18",
-            caption: "Florelia — Plate 18.",
+            alt: "Spray painting the chair",
+            caption: "Spray painting the chair",
             aspectRatio: "4/5",
             type: "perspective",
             span: "col-span-4"
@@ -1220,8 +1220,8 @@ export const projectsData: Project[] = [
           {
             id: "img-03-19",
             url: "/florelia/17.jpeg",
-            alt: "Florelia seating exploration — Plate 19",
-            caption: "Florelia — Plate 19.",
+            alt: "Spray painting the chair",
+            caption: "Spray painting the chair",
             aspectRatio: "4/5",
             type: "perspective",
             span: "col-span-4"
@@ -1229,8 +1229,8 @@ export const projectsData: Project[] = [
           {
             id: "img-03-20",
             url: "/florelia/18.jpeg",
-            alt: "Florelia seating exploration — Plate 20",
-            caption: "Florelia — Plate 20.",
+            alt: "Choosing cloth for the cushioning",
+            caption: "Choosing cloth for the cushioning",
             aspectRatio: "4/5",
             type: "perspective",
             span: "col-span-4"
@@ -1238,8 +1238,8 @@ export const projectsData: Project[] = [
           {
             id: "img-03-21",
             url: "/florelia/19.jpeg",
-            alt: "Florelia seating exploration — Plate 21",
-            caption: "Florelia — Plate 21.",
+            alt: "Final chair",
+            caption: "Final chair",
             aspectRatio: "4/5",
             type: "perspective",
             span: "col-span-4"
@@ -1257,7 +1257,7 @@ export const projectsData: Project[] = [
             id: "img-03-feat-01",
             url: "/florelia/features.jpg",
             alt: "Florelia seating features overview",
-            caption: "Features — Design highlights and ergonomic detailing.",
+            caption: "",
             aspectRatio: "3/2",
             type: "detail-material",
             span: "col-span-6"
@@ -1266,7 +1266,7 @@ export const projectsData: Project[] = [
             id: "img-03-feat-02",
             url: "/florelia/image.png",
             alt: "Florelia seating feature detail",
-            caption: "Features — Material and structural integration.",
+            caption: "",
             aspectRatio: "3/2",
             type: "detail-material",
             span: "col-span-6"
@@ -1284,7 +1284,7 @@ export const projectsData: Project[] = [
             id: "img-03-td-01",
             url: "/florelia/Chair 1_page-0001.jpg",
             alt: "Technical drawing for Florelia Chair 1",
-            caption: "Technical Drawing — Chair 01.",
+            caption: "",
             aspectRatio: "3/2",
             type: "axonometric-plan",
             span: "col-span-6"
@@ -1293,7 +1293,7 @@ export const projectsData: Project[] = [
             id: "img-03-td-02",
             url: "/florelia/CHAIR2_page-0001.jpg",
             alt: "Technical drawing for Florelia Chair 2",
-            caption: "Technical Drawing — Chair 02.",
+            caption: "",
             aspectRatio: "3/2",
             type: "axonometric-plan",
             span: "col-span-6"
@@ -1303,15 +1303,15 @@ export const projectsData: Project[] = [
       {
         id: "sec-03-04-final-products",
         number: "04",
-        eyebrow: "FINAL PRODUCTS",
-        title: "Final Products",
+        eyebrow: "FINAL PRODUCT",
+        title: "Final Product",
         description: "Finished physical prototypes of the Florelia seating pieces.",
         images: [
           {
             id: "img-03-fp-01",
             url: "/florelia/WhatsApp Image 2026-12-17 at 15.51.39 (5).jpeg",
-            alt: "Florelia final product view 01",
-            caption: "Final Product — Chair 01.",
+            alt: "Final Product",
+            caption: "Final Product",
             aspectRatio: "4/5",
             type: "perspective",
             span: "col-span-4"
@@ -1319,8 +1319,8 @@ export const projectsData: Project[] = [
           {
             id: "img-03-fp-02",
             url: "/florelia/WhatsApp Image 2026-12-17 at 15.51.39 (12).jpeg",
-            alt: "Florelia final product view 02",
-            caption: "Final Product — Chair 02.",
+            alt: "Jury Day",
+            caption: "Jury Day",
             aspectRatio: "4/5",
             type: "perspective",
             span: "col-span-4"
@@ -1368,8 +1368,8 @@ export const projectsData: Project[] = [
     coverImage: {
       id: "img-04-cover",
       url: "/pratap/0.jpg",
-      alt: "Pratapnagar Railway Shed — Cover",
-      caption: "Pratapnagar Railway Shed — Adaptive reuse and heritage documentation.",
+      alt: "Pratapnagar Railway Shed",
+      caption: "Pratapnagar Railway Shed",
       aspectRatio: "4/3",
       type: "hero"
     },
@@ -1791,8 +1791,8 @@ export const projectsData: Project[] = [
     coverImage: {
       id: "img-05-cover",
       url: "/copper/1.jpg",
-      alt: "Copper Bell Art — Cover",
-      caption: "Copper Bell Art — Handcrafted copper bell installation.",
+      alt: "Copper Bell Art",
+      caption: "Copper Bell Art",
       aspectRatio: "4/5",
       type: "hero"
     },

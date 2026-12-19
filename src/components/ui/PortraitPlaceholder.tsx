@@ -4,6 +4,7 @@ import { useState } from "react";
 import Image from "next/image";
 import { User, Sparkles } from "lucide-react";
 import { cn } from "@/lib/utils";
+import ImageLightbox from "@/components/ui/ImageLightbox";
 
 interface PortraitProps {
   src?: string;
@@ -12,26 +13,32 @@ interface PortraitProps {
 
 export default function PortraitPlaceholder({ src, className }: PortraitProps) {
   const [imageError, setImageError] = useState(false);
-  const hasRealImage = src && !imageError;
+  const [lightboxOpen, setLightboxOpen] = useState(false);
+  const hasRealImage = Boolean(src && !imageError);
 
   return (
-    <div
-      className={cn(
-        "group relative w-full max-w-[340px] sm:max-w-[380px] lg:max-w-[420px] aspect-[4/5] overflow-hidden bg-[#F4F1EA] border border-[#E5E1D7] shadow-xs",
-        className
-      )}
-    >
-      {hasRealImage ? (
-        <Image
-          src={src}
-          alt="Devashree Vaid — Interior Designer"
-          fill
-          priority
-          sizes="(max-width: 768px) 100vw, 420px"
-          onError={() => setImageError(true)}
-          className="object-cover object-top transition-transform duration-1000 ease-out group-hover:scale-[1.02]"
-        />
-      ) : (
+    <>
+      <div
+        onClick={() => {
+          if (hasRealImage) setLightboxOpen(true);
+        }}
+        className={cn(
+          "group relative w-full max-w-[340px] sm:max-w-[380px] lg:max-w-[420px] aspect-[4/5] overflow-hidden rounded-2xl bg-[#F4F1EA] border border-[#E5E1D7] shadow-xs",
+          hasRealImage && "cursor-zoom-in",
+          className
+        )}
+      >
+        {hasRealImage && src ? (
+          <Image
+            src={src}
+            alt="Devashree Vaid — Interior Designer"
+            fill
+            priority
+            sizes="(max-width: 768px) 100vw, 420px"
+            onError={() => setImageError(true)}
+            className="object-cover object-top transition-transform duration-1000 ease-out group-hover:scale-[1.03]"
+          />
+        ) : (
         /* Editorial Stylized Designer Portrait Placeholder */
         <div className="absolute inset-0 flex flex-col justify-between p-6 sm:p-7 select-none bg-[#F5F2EB]">
           {/* Subtle architectural background texture */}
@@ -79,6 +86,16 @@ export default function PortraitPlaceholder({ src, className }: PortraitProps) {
           </div>
         </div>
       )}
-    </div>
+      </div>
+
+      {hasRealImage && src && (
+        <ImageLightbox
+          src={src}
+          alt="Devashree Vaid — Interior Designer"
+          isOpen={lightboxOpen}
+          onClose={() => setLightboxOpen(false)}
+        />
+      )}
+    </>
   );
 }

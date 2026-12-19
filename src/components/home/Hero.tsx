@@ -127,7 +127,7 @@ export default function Hero() {
         {/* Right Portrait & Architectural Stamp Column */}
         <div className="lg:col-span-5 flex flex-col items-center lg:items-end justify-center">
           <div ref={portraitRef} className="relative w-full flex justify-center lg:justify-end">
-            <PortraitPlaceholder src="/pfp.png" />
+            <PortraitPlaceholder src="/rest/pfp.png" />
           </div>
         </div>
       </div>

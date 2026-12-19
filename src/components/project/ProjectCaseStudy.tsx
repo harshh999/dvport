@@ -106,7 +106,7 @@ export default function ProjectCaseStudy({ caseStudy }: ProjectCaseStudyProps) {
         </div>
 
         <div className="lg:col-span-8">
-          <p className="font-serif text-xl sm:text-2xl text-[#141413] font-normal leading-relaxed max-w-2xl">
+          <p className="text-base sm:text-lg text-[#686660] font-sans leading-relaxed max-w-2xl">
             {caseStudy.designIntent.text}
           </p>
         </div>

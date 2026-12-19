@@ -112,6 +112,7 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
                   aspectRatio={project.coverImage.aspectRatio}
                   type={project.coverImage.type}
                   projectTitle={project.title}
+                  showOverlayInfo={false}
                   priority={true}
                 />
               </div>
@@ -274,6 +275,7 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
                                 aspectRatio={img.aspectRatio}
                                 type={img.type}
                                 projectTitle={project.title}
+                                showOverlayInfo={!(secIdx === 0 && idx === 0 && section.id.includes("cover"))}
                                 priority={secIdx === 0 && idx === 0}
                               />
                             </div>
@@ -304,6 +306,7 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
                 type={project.coverImage.type}
                 projectNumber={project.number}
                 projectTitle={project.title}
+                showOverlayInfo={false}
                 priority={true}
               />
             </div>
