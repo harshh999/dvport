@@ -185,8 +185,76 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
                       </div>
                     )}
 
-                    {/* Section Images or Forthcoming Placeholder */}
-                    {section.images.length > 0 ? (
+                    {/* Optional Subsections (hierarchical sub-galleries) */}
+                    {section.subsections && section.subsections.length > 0 ? (
+                      <div className="space-y-10 sm:space-y-12">
+                        {section.subsections.map((sub, subIdx) => {
+                          const subAllFullWidth =
+                            sub.images.length > 0 &&
+                            sub.images.every((img) => img.span === "col-span-12");
+                          const subSinglePortrait =
+                            sub.images.length === 1 && sub.images[0].aspectRatio === "4/5";
+
+                          return (
+                            <div
+                              key={sub.id}
+                              className={
+                                subIdx === 0
+                                  ? "space-y-5"
+                                  : "border-t border-[#E5E1D7] pt-8 sm:pt-10 space-y-5"
+                              }
+                            >
+                              <div className="space-y-1.5 max-w-2xl">
+                                <div className="flex items-baseline gap-2.5">
+                                  <span className="font-mono text-xs text-[#857B6E] tracking-wider">
+                                    {sub.number}
+                                  </span>
+                                  <h3 className="font-serif text-xl sm:text-2xl font-normal text-[#141413] tracking-tight">
+                                    {sub.title}
+                                  </h3>
+                                </div>
+                                {sub.description && (
+                                  <p className="text-xs sm:text-sm text-[#686660] font-sans leading-relaxed">
+                                    {sub.description}
+                                  </p>
+                                )}
+                              </div>
+
+                              <div
+                                className={`grid grid-cols-1 md:grid-cols-12 gap-5 sm:gap-6 items-start ${
+                                  subSinglePortrait
+                                    ? "max-w-md"
+                                    : subAllFullWidth
+                                      ? "max-w-3xl"
+                                      : "max-w-5xl"
+                                }`}
+                              >
+                                {sub.images.map((img) => {
+                                  const desktopSpan = subSinglePortrait
+                                    ? "md:col-span-12"
+                                    : img.span
+                                      ? spanMap[img.span] || img.span
+                                      : "md:col-span-6";
+
+                                  return (
+                                    <div key={img.id} className={`col-span-1 ${desktopSpan} w-full`}>
+                                      <ArchitecturalImage
+                                        src={img.url}
+                                        alt={img.alt}
+                                        caption={img.caption}
+                                        aspectRatio={img.aspectRatio}
+                                        type={img.type}
+                                        projectTitle={project.title}
+                                      />
+                                    </div>
+                                  );
+                                })}
+                              </div>
+                            </div>
+                          );
+                        })}
+                      </div>
+                    ) : section.images.length > 0 ? (
                       <div
                         className={`grid grid-cols-1 md:grid-cols-12 gap-5 sm:gap-6 items-start ${
                           allFullWidth ? "max-w-3xl" : "max-w-5xl"

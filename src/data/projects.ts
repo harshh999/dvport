@@ -8,6 +8,14 @@ export interface ProjectImage {
   span?: "col-span-1" | "col-span-2" | "col-span-12" | "col-span-6" | "col-span-8" | "col-span-4";
 }
 
+export interface ProjectGallerySubsection {
+  id: string;
+  number: string;
+  title: string;
+  description?: string;
+  images: ProjectImage[];
+}
+
 export interface ProjectGallerySection {
   id: string;
   number: string;
@@ -20,6 +28,7 @@ export interface ProjectGallerySection {
   }[];
   note?: string;
   images: ProjectImage[];
+  subsections?: ProjectGallerySubsection[];
 }
 
 export interface ProjectCaseStudy {
@@ -1418,6 +1427,328 @@ export const projectsData: Project[] = [
         aspectRatio: "4/5",
         type: "detail-material",
         span: "col-span-4"
+      }
+    ],
+    gallerySections: [
+      {
+        id: "sec-04-01-case-study",
+        number: "01",
+        eyebrow: "CASE STUDY",
+        title: "Case Study",
+        description: "Site documentation, measured drawings, and spatial activity analysis of the Pratapnagar Railway Shed.",
+        images: [],
+        subsections: [
+          {
+            id: "sub-04-01-documentation",
+            number: "1.1",
+            title: "Documentation",
+            description: "Existing photographic documentation of the railway shed structure, masonry arches, and interior envelope.",
+            images: [
+              {
+                id: "img-04-doc-01",
+                url: "/pratap/1.jpg",
+                alt: "Pratapnagar Railway Shed — Documentation 01",
+                caption: "Documentation — Plate 01.",
+                aspectRatio: "4/3",
+                type: "spatial-wide",
+                span: "col-span-4"
+              },
+              {
+                id: "img-04-doc-02",
+                url: "/pratap/2.jpg",
+                alt: "Pratapnagar Railway Shed — Documentation 02",
+                caption: "Documentation — Plate 02.",
+                aspectRatio: "4/3",
+                type: "perspective",
+                span: "col-span-4"
+              },
+              {
+                id: "img-04-doc-03",
+                url: "/pratap/3.jpg",
+                alt: "Pratapnagar Railway Shed — Documentation 03",
+                caption: "Documentation — Plate 03.",
+                aspectRatio: "4/3",
+                type: "detail-material",
+                span: "col-span-4"
+              },
+              {
+                id: "img-04-doc-04",
+                url: "/pratap/3.1.jpg",
+                alt: "Pratapnagar Railway Shed — Documentation 04",
+                caption: "Documentation — Plate 04.",
+                aspectRatio: "4/5",
+                type: "spatial-wide",
+                span: "col-span-4"
+              },
+              {
+                id: "img-04-doc-05",
+                url: "/pratap/4.jpg",
+                alt: "Pratapnagar Railway Shed — Documentation 05",
+                caption: "Documentation — Plate 05.",
+                aspectRatio: "4/5",
+                type: "perspective",
+                span: "col-span-4"
+              },
+              {
+                id: "img-04-doc-06",
+                url: "/pratap/5.jpg",
+                alt: "Pratapnagar Railway Shed — Documentation 06",
+                caption: "Documentation — Plate 06.",
+                aspectRatio: "4/5",
+                type: "detail-material",
+                span: "col-span-4"
+              }
+            ]
+          },
+          {
+            id: "sub-04-02-drawings",
+            number: "1.2",
+            title: "Drawings",
+            description: "Measured architectural drawings and orthographic documentation of the existing shed.",
+            images: [
+              {
+                id: "img-04-drw-01",
+                url: "/pratap/drawing.png",
+                alt: "Pratapnagar Railway Shed — Case Study Drawing 01",
+                caption: "Measured Drawing — Sheet 01.",
+                aspectRatio: "4/3",
+                type: "axonometric-plan",
+                span: "col-span-6"
+              },
+              {
+                id: "img-04-drw-02",
+                url: "/pratap/image.png",
+                alt: "Pratapnagar Railway Shed — Case Study Drawing 02",
+                caption: "Measured Drawing — Sheet 02.",
+                aspectRatio: "4/5",
+                type: "axonometric-plan",
+                span: "col-span-4"
+              },
+              {
+                id: "img-04-drw-03",
+                url: "/pratap/drawing_1.png",
+                alt: "Pratapnagar Railway Shed — Case Study Drawing 03",
+                caption: "Measured Drawing — Sheet 03.",
+                aspectRatio: "4/5",
+                type: "axonometric-plan",
+                span: "col-span-4"
+              },
+              {
+                id: "img-04-drw-04",
+                url: "/pratap/image copy.png",
+                alt: "Pratapnagar Railway Shed — Case Study Drawing 04",
+                caption: "Measured Drawing — Sheet 04.",
+                aspectRatio: "4/5",
+                type: "axonometric-plan",
+                span: "col-span-4"
+              }
+            ]
+          },
+          {
+            id: "sub-04-03-analysis",
+            number: "1.3",
+            title: "Analysis",
+            description: "Activity mapping and spatial circulation analysis across the shed.",
+            images: [
+              {
+                id: "img-04-ana-01",
+                url: "/pratap/ACTIVITY MAPPING1.png",
+                alt: "Pratapnagar Railway Shed — Activity Mapping Analysis",
+                caption: "Activity Mapping — Spatial usage and circulation study.",
+                aspectRatio: "4/5",
+                type: "axonometric-plan",
+                span: "col-span-12"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        id: "sec-04-02-reimagining",
+        number: "02",
+        eyebrow: "DESIGN INTERVENTION",
+        title: "Reimagining Interiors of The Built Spaces",
+        description: "Spatial design progression from early concept trials and physical models to technical drawings, abstract studies, and furniture prototyping.",
+        images: [],
+        subsections: [
+          {
+            id: "sub-04-04-concept-trials",
+            number: "2.1",
+            title: "Concept Trials",
+            images: [
+              {
+                id: "img-04-ct-01",
+                url: "/pratap/image copy 2.png",
+                alt: "Concept Trial 01",
+                caption: "Concept Trial — Iteration 01.",
+                aspectRatio: "3/2",
+                type: "perspective",
+                span: "col-span-4"
+              },
+              {
+                id: "img-04-ct-02",
+                url: "/pratap/image copy 3.png",
+                alt: "Concept Trial 02",
+                caption: "Concept Trial — Iteration 02.",
+                aspectRatio: "3/2",
+                type: "perspective",
+                span: "col-span-4"
+              },
+              {
+                id: "img-04-ct-03",
+                url: "/pratap/image copy 4.png",
+                alt: "Concept Trial 03",
+                caption: "Concept Trial — Iteration 03.",
+                aspectRatio: "4/5",
+                type: "perspective",
+                span: "col-span-4"
+              }
+            ]
+          },
+          {
+            id: "sub-04-05-final-model",
+            number: "2.2",
+            title: "Final Model",
+            images: [
+              {
+                id: "img-04-fm-01",
+                url: "/pratap/d1.png",
+                alt: "Final Model — View 01",
+                caption: "Final Model — View 01.",
+                aspectRatio: "4/5",
+                type: "perspective",
+                span: "col-span-4"
+              },
+              {
+                id: "img-04-fm-02",
+                url: "/pratap/image copy 5.png",
+                alt: "Final Model — View 02",
+                caption: "Final Model — View 02.",
+                aspectRatio: "4/5",
+                type: "perspective",
+                span: "col-span-4"
+              }
+            ]
+          },
+          {
+            id: "sub-04-06-drawings",
+            number: "2.3",
+            title: "Drawings",
+            images: [
+              {
+                id: "img-04-idrw-01",
+                url: "/pratap/d2.png",
+                alt: "Intervention Drawing 01",
+                caption: "Intervention Drawing — Sheet 01.",
+                aspectRatio: "3/2",
+                type: "axonometric-plan",
+                span: "col-span-6"
+              },
+              {
+                id: "img-04-idrw-02",
+                url: "/pratap/d3.png",
+                alt: "Intervention Drawing 02",
+                caption: "Intervention Drawing — Sheet 02.",
+                aspectRatio: "3/2",
+                type: "axonometric-plan",
+                span: "col-span-6"
+              }
+            ]
+          },
+          {
+            id: "sub-04-07-part-model",
+            number: "2.4",
+            title: "Part Model",
+            images: [
+              {
+                id: "img-04-pm-01",
+                url: "/florelia/11.jpeg",
+                alt: "Part Model — View 01",
+                caption: "Part Model — Study 01.",
+                aspectRatio: "4/5",
+                type: "detail-material",
+                span: "col-span-4"
+              },
+              {
+                id: "img-04-pm-02",
+                url: "/pratap/f2.png",
+                alt: "Part Model — View 02",
+                caption: "Part Model — Study 02.",
+                aspectRatio: "3/2",
+                type: "detail-material",
+                span: "col-span-4"
+              },
+              {
+                id: "img-04-pm-03",
+                url: "/pratap/f3.png",
+                alt: "Part Model — View 03",
+                caption: "Part Model — Study 03.",
+                aspectRatio: "3/2",
+                type: "detail-material",
+                span: "col-span-4"
+              },
+              {
+                id: "img-04-pm-04",
+                url: "/pratap/f4.png",
+                alt: "Part Model — View 04",
+                caption: "Part Model — Study 04.",
+                aspectRatio: "3/2",
+                type: "detail-material",
+                span: "col-span-6"
+              },
+              {
+                id: "img-04-pm-05",
+                url: "/pratap/f5.png",
+                alt: "Part Model — View 05",
+                caption: "Part Model — Study 05.",
+                aspectRatio: "3/2",
+                type: "detail-material",
+                span: "col-span-6"
+              }
+            ]
+          },
+          {
+            id: "sub-04-08-abstract",
+            number: "2.5",
+            title: "Abstract",
+            images: [
+              {
+                id: "img-04-abs-01",
+                url: "/pratap/dv.png",
+                alt: "Abstract Design Study",
+                caption: "Abstract — Spatial and visual composition.",
+                aspectRatio: "4/3",
+                type: "perspective",
+                span: "col-span-12"
+              }
+            ]
+          },
+          {
+            id: "sub-04-09-furniture-prototype",
+            number: "2.6",
+            title: "Furniture Prototype",
+            images: [
+              {
+                id: "img-04-fp-01",
+                url: "/pratap/L1.png",
+                alt: "Furniture Prototype — View 01",
+                caption: "Furniture Prototype — Study 01.",
+                aspectRatio: "4/3",
+                type: "millwork-joinery",
+                span: "col-span-6"
+              },
+              {
+                id: "img-04-fp-02",
+                url: "/pratap/L2.png",
+                alt: "Furniture Prototype — View 02",
+                caption: "Furniture Prototype — Study 02.",
+                aspectRatio: "4/3",
+                type: "millwork-joinery",
+                span: "col-span-6"
+              }
+            ]
+          }
+        ]
       }
     ]
   },
