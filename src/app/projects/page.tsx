@@ -115,9 +115,6 @@ export default function ProjectsPage() {
                           {project.title}
                         </h2>
                       </Link>
-                      <p className="text-xs font-mono uppercase tracking-widest text-[#8E8B83]">
-                        {project.location} {project.area ? `• ${project.area}` : ""}
-                      </p>
                     </div>
 
                     <p className="text-sm sm:text-base text-[#686660] font-sans leading-relaxed">

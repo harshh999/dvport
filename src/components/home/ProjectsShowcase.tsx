@@ -3,7 +3,7 @@
 import { useEffect, useRef } from "react";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
-import { registerGSAP, gsap, ScrollTrigger } from "@/lib/gsap";
+import { registerGSAP, gsap } from "@/lib/gsap";
 import SectionHeading from "@/components/ui/SectionHeading";
 import ArchitecturalImage from "@/components/ui/ArchitecturalImage";
 import { projectsData } from "@/data/projects";
@@ -21,13 +21,13 @@ export default function ProjectsShowcase() {
       const projectCards = gsap.utils.toArray<HTMLElement>(".project-editorial-row");
       projectCards.forEach((card) => {
         gsap.from(card, {
-          y: 40,
+          y: 32,
           opacity: 0,
-          duration: 1.1,
-          ease: "power3.out",
+          duration: 1.5,
+          ease: "power2.out",
           scrollTrigger: {
             trigger: card,
-            start: "top 82%",
+            start: "top 86%",
           },
         });
       });
@@ -107,7 +107,7 @@ export default function ProjectsShowcase() {
                       </span>
                     </div>
 
-                    {/* Title & Subtitle */}
+                    {/* Title */}
                     <div className="space-y-3">
                       <Link
                         href={`/projects/${project.slug}`}
@@ -117,9 +117,6 @@ export default function ProjectsShowcase() {
                           {project.title}
                         </h3>
                       </Link>
-                      <p className="text-xs font-mono uppercase tracking-widest text-[#8E8B83]">
-                        {project.location} {project.area ? `• ${project.area}` : ""}
-                      </p>
                     </div>
 
                     {/* Summary Description */}

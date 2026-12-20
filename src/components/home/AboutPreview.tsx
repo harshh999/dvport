@@ -2,7 +2,6 @@
 
 import { useEffect, useRef } from "react";
 import Link from "next/link";
-import { ArrowUpRight } from "lucide-react";
 import { registerGSAP, gsap } from "@/lib/gsap";
 
 export default function AboutPreview() {
@@ -18,12 +17,12 @@ export default function AboutPreview() {
       gsap.from(".about-reveal", {
         y: 20,
         opacity: 0,
-        duration: 0.9,
-        stagger: 0.1,
-        ease: "power3.out",
+        duration: 1.4,
+        stagger: 0.14,
+        ease: "power2.out",
         scrollTrigger: {
           trigger: containerRef.current,
-          start: "top 80%",
+          start: "top 85%",
         },
       });
     }, containerRef);
@@ -89,15 +88,28 @@ export default function AboutPreview() {
             </div>
           </div>
 
-          {/* Right Column: Anchored Education Card */}
+          {/* Right Column: Anchored Education & Experience Card */}
           <div className="lg:col-span-5 about-reveal">
-            <div className="bg-[#FBFBFA] border border-[#E5E1D7] p-8 sm:p-10 space-y-6 shadow-xs">
+            <div className="bg-[#FBFBFA] border border-[#E5E1D7] rounded-xl p-8 sm:p-10 space-y-6 shadow-xs">
               <div className="flex items-center justify-between border-b border-[#E5E1D7] pb-3 font-mono text-xs text-[#8E8B83] tracking-widest uppercase">
-                <span>ACADEMIC BACKGROUND</span>
-                <span>EDUCATION</span>
+                <span>EDUCATION &amp; EXPERIENCE</span>
+                <span>BACKGROUND</span>
               </div>
 
               <div className="space-y-6">
+                {/* Experience */}
+                <div className="space-y-1 pb-5 border-b border-[#E5E1D7]/70">
+                  <span className="font-mono text-[11px] text-[#8E8B83] uppercase tracking-wider block">
+                    EXPERIENCE • 3 MONTHS
+                  </span>
+                  <h3 className="font-serif text-xl sm:text-2xl text-[#141413] font-normal">
+                    Naandi Parikh
+                  </h3>
+                  <p className="text-xs font-sans text-[#686660]">
+                    Junior Interior Designer • Ahmedabad, India
+                  </p>
+                </div>
+
                 {/* Bachelor's Degree */}
                 <div className="space-y-1 pb-5 border-b border-[#E5E1D7]/70">
                   <span className="font-mono text-[11px] text-[#8E8B83] uppercase tracking-wider block">

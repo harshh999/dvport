@@ -20,16 +20,16 @@ export default function SkillsPreview() {
 
       gsap.fromTo(
         ".skill-anim-item",
-        { opacity: 0, y: 15 },
+        { opacity: 0, y: 16 },
         {
           opacity: 1,
           y: 0,
-          duration: 0.8,
-          stagger: 0.05,
+          duration: 1.3,
+          stagger: 0.08,
           ease: "power2.out",
           scrollTrigger: {
             trigger: containerRef.current,
-            start: "top 80%",
+            start: "top 85%",
           },
         }
       );

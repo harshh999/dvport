@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import { registerGSAP, gsap, ScrollTrigger } from "@/lib/gsap";
+import { registerGSAP, gsap } from "@/lib/gsap";
 import ArchitecturalImage from "@/components/ui/ArchitecturalImage";
 import SectionHeading from "@/components/ui/SectionHeading";
 import { Project } from "@/data/projects";

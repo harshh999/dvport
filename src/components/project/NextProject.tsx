@@ -3,7 +3,7 @@
 import { useEffect, useRef } from "react";
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
-import { registerGSAP, gsap, ScrollTrigger } from "@/lib/gsap";
+import { registerGSAP, gsap } from "@/lib/gsap";
 import { Project } from "@/data/projects";
 
 interface NextProjectProps {
@@ -21,14 +21,14 @@ export default function NextProject({ nextProject }: NextProjectProps) {
       if (prefersReducedMotion) return;
 
       gsap.from(".next-reveal", {
-        y: 40,
+        y: 30,
         opacity: 0,
-        duration: 1.1,
-        stagger: 0.1,
-        ease: "power3.out",
+        duration: 1.4,
+        stagger: 0.14,
+        ease: "power2.out",
         scrollTrigger: {
           trigger: containerRef.current,
-          start: "top 80%",
+          start: "top 85%",
         },
       });
     }, containerRef);
@@ -60,9 +60,6 @@ export default function NextProject({ nextProject }: NextProjectProps) {
           {/* Major Title Link with Hover Transition */}
           <div className="next-reveal flex flex-col md:flex-row md:items-end justify-between gap-8 py-6">
             <div className="space-y-4 max-w-3xl">
-              <span className="font-mono text-xs text-[#857B6E] uppercase tracking-widest block">
-                {nextProject.location}
-              </span>
               <h3 className="font-serif text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-normal text-[#FBFBFA] group-hover:text-[#DDD8CE] transition-colors leading-[1.05]">
                 {nextProject.title}
               </h3>

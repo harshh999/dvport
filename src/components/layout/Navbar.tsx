@@ -9,8 +9,8 @@ import { cn } from "@/lib/utils";
 const navItems = [
   { name: "Home", target: "home" },
   { name: "About", target: "about" },
-  { name: "Skills", target: "skills" },
   { name: "Projects", target: "projects" },
+  { name: "Skills", target: "skills" },
   { name: "Contact", target: "contact" },
 ];
 
@@ -34,33 +34,42 @@ export default function Navbar() {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  // ScrollSpy / Active Section detection via IntersectionObserver on homepage
+  // ScrollSpy / Active Section detection via scroll position on homepage
   useEffect(() => {
     if (pathname !== "/") return;
 
-    const sections = ["home", "about", "skills", "projects", "contact"];
-    const observerOptions = {
-      root: null,
-      rootMargin: "-20% 0px -40% 0px",
-      threshold: 0.1,
-    };
+    const sections = ["home", "about", "projects", "skills", "contact"];
 
-    const handleIntersect: IntersectionObserverCallback = (entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          setActiveSection(entry.target.id);
+    const updateActiveSection = () => {
+      const triggerY = window.innerHeight * 0.35;
+      const nearBottom =
+        window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 80;
+
+      if (nearBottom) {
+        setActiveSection("contact");
+        return;
+      }
+
+      let current = "home";
+      for (const id of sections) {
+        const el = document.getElementById(id);
+        if (el) {
+          const rect = el.getBoundingClientRect();
+          if (rect.top <= triggerY) {
+            current = id;
+          }
         }
-      });
+      }
+      setActiveSection(current);
     };
 
-    const observer = new IntersectionObserver(handleIntersect, observerOptions);
-
-    sections.forEach((id) => {
-      const el = document.getElementById(id);
-      if (el) observer.observe(el);
-    });
-
-    return () => observer.disconnect();
+    updateActiveSection();
+    window.addEventListener("scroll", updateActiveSection, { passive: true });
+    window.addEventListener("resize", updateActiveSection, { passive: true });
+    return () => {
+      window.removeEventListener("scroll", updateActiveSection);
+      window.removeEventListener("resize", updateActiveSection);
+    };
   }, [pathname]);
 
   // Handle smooth scroll navigation on home page; let <Link> handle cross-page navigation in 1 click

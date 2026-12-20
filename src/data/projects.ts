@@ -316,7 +316,7 @@ export const projectsData: Project[] = [
             caption: "Existing OPD Seating - Bench-1, GMERS Hospital (Gujarat Medical Education and Research Society) Vadodara.",
             aspectRatio: "4/5",
             type: "detail-material",
-            span: "col-span-4"
+            span: "col-span-6"
           },
           {
             id: "img-01-05",
@@ -325,7 +325,7 @@ export const projectsData: Project[] = [
             caption: "Existing OPD Seating - Bench-2, GMERS Hospital (Gujarat Medical Education and Research Society) Vadodara.",
             aspectRatio: "4/5",
             type: "detail-material",
-            span: "col-span-4"
+            span: "col-span-6"
           }
         ]
       },
@@ -1314,7 +1314,7 @@ export const projectsData: Project[] = [
             caption: "Final Product",
             aspectRatio: "4/5",
             type: "perspective",
-            span: "col-span-4"
+            span: "col-span-6"
           },
           {
             id: "img-03-fp-02",
@@ -1323,7 +1323,7 @@ export const projectsData: Project[] = [
             caption: "Jury Day",
             aspectRatio: "4/5",
             type: "perspective",
-            span: "col-span-4"
+            span: "col-span-6"
           }
         ]
       }
@@ -1447,8 +1447,8 @@ export const projectsData: Project[] = [
               {
                 id: "img-04-doc-01",
                 url: "/pratap/1.jpg",
-                alt: "Pratapnagar Railway Shed — Documentation 01",
-                caption: "Documentation — Plate 01.",
+                alt: "Shed Area",
+                caption: "Shed Area",
                 aspectRatio: "4/3",
                 type: "spatial-wide",
                 span: "col-span-4"
@@ -1456,8 +1456,8 @@ export const projectsData: Project[] = [
               {
                 id: "img-04-doc-02",
                 url: "/pratap/2.jpg",
-                alt: "Pratapnagar Railway Shed — Documentation 02",
-                caption: "Documentation — Plate 02.",
+                alt: "Shed",
+                caption: "Shed",
                 aspectRatio: "4/3",
                 type: "perspective",
                 span: "col-span-4"
@@ -1465,8 +1465,8 @@ export const projectsData: Project[] = [
               {
                 id: "img-04-doc-03",
                 url: "/pratap/3.jpg",
-                alt: "Pratapnagar Railway Shed — Documentation 03",
-                caption: "Documentation — Plate 03.",
+                alt: "Turn table and shed",
+                caption: "Turn table and shed",
                 aspectRatio: "4/3",
                 type: "detail-material",
                 span: "col-span-4"
@@ -1474,8 +1474,8 @@ export const projectsData: Project[] = [
               {
                 id: "img-04-doc-04",
                 url: "/pratap/3.1.jpg",
-                alt: "Pratapnagar Railway Shed — Documentation 04",
-                caption: "Documentation — Plate 04.",
+                alt: "Turn Table and Shed",
+                caption: "Turn Table and Shed",
                 aspectRatio: "4/5",
                 type: "spatial-wide",
                 span: "col-span-4"
@@ -1483,8 +1483,8 @@ export const projectsData: Project[] = [
               {
                 id: "img-04-doc-05",
                 url: "/pratap/4.jpg",
-                alt: "Pratapnagar Railway Shed — Documentation 05",
-                caption: "Documentation — Plate 05.",
+                alt: "Turn table",
+                caption: "Turn table",
                 aspectRatio: "4/5",
                 type: "perspective",
                 span: "col-span-4"
@@ -1492,8 +1492,8 @@ export const projectsData: Project[] = [
               {
                 id: "img-04-doc-06",
                 url: "/pratap/5.jpg",
-                alt: "Pratapnagar Railway Shed — Documentation 06",
-                caption: "Documentation — Plate 06.",
+                alt: "Shed",
+                caption: "Shed",
                 aspectRatio: "4/5",
                 type: "detail-material",
                 span: "col-span-4"
@@ -1510,7 +1510,7 @@ export const projectsData: Project[] = [
                 id: "img-04-drw-01",
                 url: "/pratap/drawing.png",
                 alt: "Pratapnagar Railway Shed — Case Study Drawing 01",
-                caption: "Measured Drawing — Sheet 01.",
+                caption: "",
                 aspectRatio: "4/3",
                 type: "axonometric-plan",
                 span: "col-span-6"
@@ -1519,28 +1519,28 @@ export const projectsData: Project[] = [
                 id: "img-04-drw-02",
                 url: "/pratap/image.png",
                 alt: "Pratapnagar Railway Shed — Case Study Drawing 02",
-                caption: "Measured Drawing — Sheet 02.",
-                aspectRatio: "4/5",
+                caption: "",
+                aspectRatio: "4/3",
                 type: "axonometric-plan",
-                span: "col-span-4"
+                span: "col-span-6"
               },
               {
                 id: "img-04-drw-03",
                 url: "/pratap/drawing_1.png",
                 alt: "Pratapnagar Railway Shed — Case Study Drawing 03",
-                caption: "Measured Drawing — Sheet 03.",
+                caption: "",
                 aspectRatio: "4/5",
                 type: "axonometric-plan",
-                span: "col-span-4"
+                span: "col-span-6"
               },
               {
                 id: "img-04-drw-04",
                 url: "/pratap/image copy.png",
                 alt: "Pratapnagar Railway Shed — Case Study Drawing 04",
-                caption: "Measured Drawing — Sheet 04.",
+                caption: "",
                 aspectRatio: "4/5",
                 type: "axonometric-plan",
-                span: "col-span-4"
+                span: "col-span-6"
               }
             ]
           },
@@ -1578,9 +1578,9 @@ export const projectsData: Project[] = [
             images: [
               {
                 id: "img-04-ct-01",
-                url: "/pratap/image copy 2.png",
-                alt: "Concept Trial 01",
-                caption: "Concept Trial — Iteration 01.",
+                url: "/pratap/ideation.jpg",
+                alt: "Ideation",
+                caption: "Ideation",
                 aspectRatio: "3/2",
                 type: "perspective",
                 span: "col-span-4"
@@ -1588,8 +1588,8 @@ export const projectsData: Project[] = [
               {
                 id: "img-04-ct-02",
                 url: "/pratap/image copy 3.png",
-                alt: "Concept Trial 02",
-                caption: "Concept Trial — Iteration 02.",
+                alt: "Concept Trials",
+                caption: "Concept Trials",
                 aspectRatio: "3/2",
                 type: "perspective",
                 span: "col-span-4"
@@ -1597,8 +1597,8 @@ export const projectsData: Project[] = [
               {
                 id: "img-04-ct-03",
                 url: "/pratap/image copy 4.png",
-                alt: "Concept Trial 03",
-                caption: "Concept Trial — Iteration 03.",
+                alt: "Concept trials",
+                caption: "Concept trials",
                 aspectRatio: "4/5",
                 type: "perspective",
                 span: "col-span-4"
@@ -1613,33 +1613,24 @@ export const projectsData: Project[] = [
               {
                 id: "img-04-fm-01",
                 url: "/pratap/d1.png",
-                alt: "Final Model — View 01",
-                caption: "Final Model — View 01.",
+                alt: "Final Model",
+                caption: "",
                 aspectRatio: "4/5",
                 type: "perspective",
-                span: "col-span-4"
-              },
-              {
-                id: "img-04-fm-02",
-                url: "/pratap/image copy 5.png",
-                alt: "Final Model — View 02",
-                caption: "Final Model — View 02.",
-                aspectRatio: "4/5",
-                type: "perspective",
-                span: "col-span-4"
+                span: "col-span-12"
               }
             ]
           },
           {
             id: "sub-04-06-drawings",
             number: "2.3",
-            title: "Drawings",
+            title: "Intervention Drawings",
             images: [
               {
                 id: "img-04-idrw-01",
                 url: "/pratap/d2.png",
                 alt: "Intervention Drawing 01",
-                caption: "Intervention Drawing — Sheet 01.",
+                caption: "",
                 aspectRatio: "3/2",
                 type: "axonometric-plan",
                 span: "col-span-6"
@@ -1648,7 +1639,7 @@ export const projectsData: Project[] = [
                 id: "img-04-idrw-02",
                 url: "/pratap/d3.png",
                 alt: "Intervention Drawing 02",
-                caption: "Intervention Drawing — Sheet 02.",
+                caption: "",
                 aspectRatio: "3/2",
                 type: "axonometric-plan",
                 span: "col-span-6"
@@ -1658,40 +1649,31 @@ export const projectsData: Project[] = [
           {
             id: "sub-04-07-part-model",
             number: "2.4",
-            title: "Part Model",
+            title: "Part Model of the Intervention",
             images: [
-              {
-                id: "img-04-pm-01",
-                url: "/florelia/11.jpeg",
-                alt: "Part Model — View 01",
-                caption: "Part Model — Study 01.",
-                aspectRatio: "4/5",
-                type: "detail-material",
-                span: "col-span-4"
-              },
               {
                 id: "img-04-pm-02",
                 url: "/pratap/f2.png",
-                alt: "Part Model — View 02",
-                caption: "Part Model — Study 02.",
+                alt: "Part Model of the Intervention 01",
+                caption: "",
                 aspectRatio: "3/2",
                 type: "detail-material",
-                span: "col-span-4"
+                span: "col-span-6"
               },
               {
                 id: "img-04-pm-03",
                 url: "/pratap/f3.png",
-                alt: "Part Model — View 03",
-                caption: "Part Model — Study 03.",
+                alt: "Part Model of the Intervention 02",
+                caption: "",
                 aspectRatio: "3/2",
                 type: "detail-material",
-                span: "col-span-4"
+                span: "col-span-6"
               },
               {
                 id: "img-04-pm-04",
                 url: "/pratap/f4.png",
-                alt: "Part Model — View 04",
-                caption: "Part Model — Study 04.",
+                alt: "Part Model of the Intervention 03",
+                caption: "",
                 aspectRatio: "3/2",
                 type: "detail-material",
                 span: "col-span-6"
@@ -1699,8 +1681,8 @@ export const projectsData: Project[] = [
               {
                 id: "img-04-pm-05",
                 url: "/pratap/f5.png",
-                alt: "Part Model — View 05",
-                caption: "Part Model — Study 05.",
+                alt: "Part Model of the Intervention 04",
+                caption: "",
                 aspectRatio: "3/2",
                 type: "detail-material",
                 span: "col-span-6"
@@ -1716,7 +1698,7 @@ export const projectsData: Project[] = [
                 id: "img-04-abs-01",
                 url: "/pratap/dv.png",
                 alt: "Abstract Design Study",
-                caption: "Abstract — Spatial and visual composition.",
+                caption: "",
                 aspectRatio: "4/3",
                 type: "perspective",
                 span: "col-span-12"
@@ -1732,7 +1714,7 @@ export const projectsData: Project[] = [
                 id: "img-04-fp-01",
                 url: "/pratap/L1.png",
                 alt: "Furniture Prototype — View 01",
-                caption: "Furniture Prototype — Study 01.",
+                caption: "",
                 aspectRatio: "4/3",
                 type: "millwork-joinery",
                 span: "col-span-6"
@@ -1741,7 +1723,7 @@ export const projectsData: Project[] = [
                 id: "img-04-fp-02",
                 url: "/pratap/L2.png",
                 alt: "Furniture Prototype — View 02",
-                caption: "Furniture Prototype — Study 02.",
+                caption: "",
                 aspectRatio: "4/3",
                 type: "millwork-joinery",
                 span: "col-span-6"
@@ -1908,8 +1890,8 @@ export const projectsData: Project[] = [
           {
             id: "img-05-01",
             url: "/copper/2.jpg",
-            alt: "Copper Bell Art — Plate 01",
-            caption: "Copper Bell Art — Plate 01.",
+            alt: "Discussion with the Artisan",
+            caption: "Discussion with the Artisan",
             aspectRatio: "4/3",
             type: "spatial-wide",
             span: "col-span-4"
@@ -1917,8 +1899,8 @@ export const projectsData: Project[] = [
           {
             id: "img-05-02",
             url: "/copper/3.jpg",
-            alt: "Copper Bell Art — Plate 02",
-            caption: "Copper Bell Art — Plate 02.",
+            alt: "Warming up",
+            caption: "Warming up",
             aspectRatio: "4/5",
             type: "detail-material",
             span: "col-span-4"
@@ -1926,8 +1908,8 @@ export const projectsData: Project[] = [
           {
             id: "img-05-03",
             url: "/copper/4.jpg",
-            alt: "Copper Bell Art — Plate 03",
-            caption: "Copper Bell Art — Plate 03.",
+            alt: "Pieces that we created",
+            caption: "Pieces that we created",
             aspectRatio: "4/3",
             type: "perspective",
             span: "col-span-4"
@@ -1935,8 +1917,8 @@ export const projectsData: Project[] = [
           {
             id: "img-05-04",
             url: "/copper/5.jpg",
-            alt: "Copper Bell Art — Plate 04",
-            caption: "Copper Bell Art — Plate 04.",
+            alt: "Working on the installation",
+            caption: "Working on the installation",
             aspectRatio: "4/5",
             type: "detail-material",
             span: "col-span-4"
@@ -1944,8 +1926,8 @@ export const projectsData: Project[] = [
           {
             id: "img-05-05",
             url: "/copper/6.jpg",
-            alt: "Copper Bell Art — Plate 05",
-            caption: "Copper Bell Art — Plate 05.",
+            alt: "shaping the plate",
+            caption: "shaping the plate",
             aspectRatio: "4/3",
             type: "spatial-wide",
             span: "col-span-4"
@@ -1953,8 +1935,8 @@ export const projectsData: Project[] = [
           {
             id: "img-05-06",
             url: "/copper/7.jpg",
-            alt: "Copper Bell Art — Plate 06",
-            caption: "Copper Bell Art — Plate 06.",
+            alt: "The plate",
+            caption: "The plate",
             aspectRatio: "4/5",
             type: "detail-material",
             span: "col-span-4"
@@ -1962,8 +1944,8 @@ export const projectsData: Project[] = [
           {
             id: "img-05-07",
             url: "/copper/8.jpg",
-            alt: "Copper Bell Art — Plate 07",
-            caption: "Copper Bell Art — Plate 07.",
+            alt: "Assembling the installation",
+            caption: "Assembling the installation",
             aspectRatio: "4/5",
             type: "perspective",
             span: "col-span-4"
@@ -1971,8 +1953,8 @@ export const projectsData: Project[] = [
           {
             id: "img-05-08",
             url: "/copper/9.jpg",
-            alt: "Copper Bell Art — Plate 08",
-            caption: "Copper Bell Art — Plate 08.",
+            alt: "Fixing the bells",
+            caption: "Fixing the bells",
             aspectRatio: "4/3",
             type: "spatial-wide",
             span: "col-span-4"
@@ -1980,8 +1962,8 @@ export const projectsData: Project[] = [
           {
             id: "img-05-09",
             url: "/copper/10.jpg",
-            alt: "Copper Bell Art — Plate 09",
-            caption: "Copper Bell Art — Plate 09.",
+            alt: "Arranging the bells",
+            caption: "Arranging the bells",
             aspectRatio: "4/5",
             type: "detail-material",
             span: "col-span-4"
@@ -1989,19 +1971,10 @@ export const projectsData: Project[] = [
           {
             id: "img-05-10",
             url: "/copper/11.jpg",
-            alt: "Copper Bell Art — Plate 10",
-            caption: "Copper Bell Art — Plate 10.",
+            alt: "The installation",
+            caption: "The installation",
             aspectRatio: "4/3",
             type: "spatial-wide",
-            span: "col-span-6"
-          },
-          {
-            id: "img-05-11",
-            url: "/copper/IMG-20251111-WA0375.jpg",
-            alt: "Copper Bell Art — Plate 11",
-            caption: "Copper Bell Art — Plate 11.",
-            aspectRatio: "4/3",
-            type: "perspective",
             span: "col-span-6"
           }
         ]
@@ -2017,7 +1990,7 @@ export const projectsData: Project[] = [
             id: "img-05-misc-01",
             url: "/copper/WhatsApp Image 2026-12-18 at 16.25.20.jpeg",
             alt: "Copper Bell Art — Miscellaneous 01",
-            caption: "Miscellaneous — Study 01.",
+            caption: "",
             aspectRatio: "4/5",
             type: "detail-material",
             span: "col-span-4"
@@ -2026,7 +1999,7 @@ export const projectsData: Project[] = [
             id: "img-05-misc-02",
             url: "/copper/WhatsApp Image 2026-12-18 at 16.25.20 (1).jpeg",
             alt: "Copper Bell Art — Miscellaneous 02",
-            caption: "Miscellaneous — Study 02.",
+            caption: "",
             aspectRatio: "4/5",
             type: "detail-material",
             span: "col-span-4"
@@ -2035,7 +2008,7 @@ export const projectsData: Project[] = [
             id: "img-05-misc-03",
             url: "/copper/WhatsApp Image 2026-12-18 at 16.25.21.jpeg",
             alt: "Copper Bell Art — Miscellaneous 03",
-            caption: "Miscellaneous — Study 03.",
+            caption: "",
             aspectRatio: "4/5",
             type: "detail-material",
             span: "col-span-4"
@@ -2044,7 +2017,7 @@ export const projectsData: Project[] = [
             id: "img-05-misc-04",
             url: "/copper/WhatsApp Image 2026-12-18 at 16.25.21 (1).jpeg",
             alt: "Copper Bell Art — Miscellaneous 04",
-            caption: "Miscellaneous — Study 04.",
+            caption: "",
             aspectRatio: "4/5",
             type: "detail-material",
             span: "col-span-4"
@@ -2053,7 +2026,7 @@ export const projectsData: Project[] = [
             id: "img-05-misc-05",
             url: "/copper/WhatsApp Image 2026-12-18 at 16.25.22.jpeg",
             alt: "Copper Bell Art — Miscellaneous 05",
-            caption: "Miscellaneous — Study 05.",
+            caption: "",
             aspectRatio: "4/5",
             type: "detail-material",
             span: "col-span-4"
@@ -2062,10 +2035,19 @@ export const projectsData: Project[] = [
             id: "img-05-misc-06",
             url: "/copper/WhatsApp Image 2026-12-18 at 16.25.22 (1).jpeg",
             alt: "Copper Bell Art — Miscellaneous 06",
-            caption: "Miscellaneous — Study 06.",
+            caption: "",
             aspectRatio: "4/5",
             type: "detail-material",
             span: "col-span-4"
+          },
+          {
+            id: "img-05-misc-07",
+            url: "/copper/IMG-20251111-WA0375.jpg",
+            alt: "Copper Bell Art — Miscellaneous 07",
+            caption: "",
+            aspectRatio: "4/3",
+            type: "perspective",
+            span: "col-span-6"
           }
         ]
       }

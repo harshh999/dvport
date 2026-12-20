@@ -3,7 +3,7 @@
 import { useEffect, useRef } from "react";
 import Link from "next/link";
 import { ArrowDown, ArrowUpRight } from "lucide-react";
-import { registerGSAP, gsap, ScrollTrigger } from "@/lib/gsap";
+import { registerGSAP, gsap } from "@/lib/gsap";
 import PortraitPlaceholder from "@/components/ui/PortraitPlaceholder";
 import { profileData } from "@/data/profile";
 
@@ -144,7 +144,7 @@ export default function Hero() {
         </div>
 
         <a
-          href="#selected-projects"
+          href="#projects"
           className="group inline-flex items-center gap-2 text-[#686660] hover:text-[#141413] transition-colors"
         >
           <span className="uppercase tracking-wider text-[11px]">SCROLL TO WORK</span>

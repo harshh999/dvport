@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { ArrowLeft, MapPin, Calendar, Layers, Compass } from "lucide-react";
+import { ArrowLeft } from "lucide-react";
 import ArchitecturalImage from "@/components/ui/ArchitecturalImage";
 import { Project } from "@/data/projects";
 

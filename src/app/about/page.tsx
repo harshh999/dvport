@@ -69,7 +69,7 @@ export default function AboutPage() {
           {/* Right Column: Portrait Card */}
           <div className="lg:col-span-5 flex flex-col items-center lg:items-end space-y-4">
             <div className="w-full max-w-[380px] space-y-4">
-              <PortraitPlaceholder />
+              <PortraitPlaceholder src="/rest/pfp.png" />
               <div className="p-4 bg-[#F5F2EB] border border-[#E5E1D7] font-mono text-xs text-[#686660] space-y-1">
                 <div className="flex items-center justify-between text-[#141413] font-medium">
                   <span>DEVASHREE VAID</span>
@@ -81,6 +81,26 @@ export default function AboutPage() {
                 </div>
               </div>
             </div>
+          </div>
+        </section>
+
+        {/* Experience Section */}
+        <section className="space-y-8 pt-10 border-t border-[#E5E1D7]">
+          <div className="flex items-center justify-between font-mono text-xs text-[#8E8B83] uppercase border-b border-[#E5E1D7] pb-3">
+            <span className="text-[#141413]">PROFESSIONAL EXPERIENCE</span>
+            <span>PRACTICE</span>
+          </div>
+
+          <div className="bg-[#FBFBFA] border border-[#E5E1D7] rounded-xl p-8 space-y-2 max-w-2xl">
+            <span className="font-mono text-[11px] text-[#8E8B83] uppercase tracking-wider block">
+              3 MONTHS
+            </span>
+            <h3 className="font-serif text-2xl text-[#141413] font-normal">
+              Naandi Parikh
+            </h3>
+            <p className="text-sm font-sans text-[#686660]">
+              Junior Interior Designer • Ahmedabad, India
+            </p>
           </div>
         </section>
 

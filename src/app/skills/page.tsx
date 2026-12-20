@@ -3,11 +3,11 @@ import Link from "next/link";
 import { ArrowUpRight, Cpu, Layers, Compass, CheckCircle2 } from "lucide-react";
 import SectionHeading from "@/components/ui/SectionHeading";
 import { profileData } from "@/data/profile";
-import { skillCategories, designMethodology, coreSkillsList } from "@/data/skills";
+import { skillCategories, designMethodology } from "@/data/skills";
 
 export const metadata: Metadata = {
   title: "Skills & Technical Software — Devashree Vaid",
-  description: "Interior design capabilities, technical software mastery (AutoCAD, SketchUp, Enscape, Photoshop), and spatial realization methodology.",
+  description: "Interior design capabilities, technical software mastery (AutoCAD, SketchUp, Vectorworks), and spatial realization methodology.",
 };
 
 export default function SkillsPage() {
