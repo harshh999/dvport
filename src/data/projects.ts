@@ -631,56 +631,47 @@ export const projectsData: Project[] = [
     images: [
       {
         id: "img-02-01",
-        url: "/projects/residential-kitchen/01-kitchen-wide.jpg",
-        alt: "Overall kitchen perspective highlighting the island and tall unit wall",
-        caption: "Main kitchen perspective showing the harmony between natural stone, wood, and linear illumination.",
-        aspectRatio: "16/9",
+        url: "/projects/residential-kitchen/existing-01.png",
+        alt: "Existing residential kitchen sink counter and L-shaped cabinetry",
+        caption: "Existing Kitchen — Sink counter, water purifier wall, and tall storage unit.",
+        aspectRatio: "4/5",
         type: "spatial-wide",
-        span: "col-span-12"
+        span: "col-span-4"
       },
       {
         id: "img-02-02",
-        url: "/projects/residential-kitchen/02-appliance-garage.jpg",
-        alt: "Pocket doors opening to reveal concealed coffee and appliance station",
-        caption: "Pantry detail: smooth pocket doors opening to reveal an integrated marble appliance garage.",
+        url: "/projects/residential-kitchen/existing-02.png",
+        alt: "Existing residential kitchen cooktop counter and upper cabinets",
+        caption: "Existing Kitchen — Cooktop elevation, chimney, and overhead storage.",
         aspectRatio: "4/5",
-        type: "millwork-joinery",
-        span: "col-span-6"
+        type: "spatial-wide",
+        span: "col-span-4"
       },
       {
         id: "img-02-03",
-        url: "/projects/residential-kitchen/03-island-stone.jpg",
-        alt: "Close-up of quartzite waterfall counter edge and brass faucet",
-        caption: "Tactile stone study: micro-beveled quartzite edge meeting brushed black metal hardware.",
+        url: "/projects/residential-kitchen/existing-04.png",
+        alt: "Existing residential kitchen corridor looking toward dining and living zone",
+        caption: "Existing Kitchen — Circulation corridor and entry opening.",
         aspectRatio: "4/5",
-        type: "detail-material",
-        span: "col-span-6"
-      },
-      {
-        id: "img-02-04",
-        url: "/projects/residential-kitchen/04-breakfast-bar.jpg",
-        alt: "Cantilevered oak breakfast bar with minimalist bar stools",
-        caption: "Informal dining corner with cantilevered oak overhang and low-profile leather bar seating.",
-        aspectRatio: "1/1",
         type: "perspective",
         span: "col-span-4"
       },
       {
-        id: "img-02-05",
-        url: "/projects/residential-kitchen/05-lighting-channel.jpg",
-        alt: "Detail of under-cabinet recessed linear lighting channel",
-        caption: "Lighting detail: warm 3000K recessed LED strip illuminating quartzite backsplash.",
-        aspectRatio: "1/1",
-        type: "lighting-study",
-        span: "col-span-4"
+        id: "img-02-04",
+        url: "/projects/residential-kitchen/existing-03.jpg",
+        alt: "Existing residential kitchen refrigerator, microwave counter, and utility door",
+        caption: "Existing Kitchen — Refrigerator niche, microwave counter, and utility door.",
+        aspectRatio: "16/9",
+        type: "spatial-wide",
+        span: "col-span-8"
       },
       {
-        id: "img-02-06",
-        url: "/projects/residential-kitchen/06-drawer-organizer.jpg",
-        alt: "Custom walnut drawer dividers for cutlery and spice canisters",
-        caption: "Bespoke millwork: solid walnut internal drawer organizers and soft-close mechanisms.",
-        aspectRatio: "1/1",
-        type: "millwork-joinery",
+        id: "img-02-05",
+        url: "/projects/residential-kitchen/existing-05.png",
+        alt: "Existing adjacent utility and washing machine area",
+        caption: "Existing Utility — Adjacent washing area and window ventilation.",
+        aspectRatio: "4/5",
+        type: "detail-material",
         span: "col-span-4"
       }
     ],
@@ -1907,10 +1898,10 @@ export const projectsData: Project[] = [
           },
           {
             id: "img-05-03",
-            url: "/copper/4.jpg",
+            url: "/copper/pieces.jpg",
             alt: "Pieces that we created",
             caption: "Pieces that we created",
-            aspectRatio: "4/3",
+            aspectRatio: "3/2",
             type: "perspective",
             span: "col-span-4"
           },

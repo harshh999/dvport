@@ -14,7 +14,7 @@ export default function Footer() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-16 items-start">
           {/* Left Column: Headline & Description */}
           <div className="lg:col-span-7 space-y-4">
-            <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl xl:text-6xl font-normal leading-[1.12] tracking-tight text-[#FBFBFA]">
+            <h2 className="font-serif text-2xl sm:text-4xl lg:text-5xl xl:text-6xl font-normal leading-[1.15] sm:leading-[1.12] tracking-tight text-[#FBFBFA]">
               Thoughtful spaces, shaped with intention.
             </h2>
             <p className="text-xs sm:text-sm text-[#8E8B83] font-sans max-w-xl leading-relaxed">
@@ -31,7 +31,7 @@ export default function Footer() {
               <div>
                 <a
                   href={`mailto:${profileData.contact.email}`}
-                  className="group inline-flex items-center gap-2 font-serif text-lg text-[#FBFBFA] hover:text-[#C9BEAC] transition-colors"
+                  className="group inline-flex items-center gap-2 font-serif text-base sm:text-lg text-[#FBFBFA] hover:text-[#C9BEAC] transition-colors break-all"
                 >
                   <Mail className="w-3.5 h-3.5 text-[#857B6E]" />
                   <span>{profileData.contact.email}</span>
@@ -47,7 +47,7 @@ export default function Footer() {
         </div>
 
         {/* Compact Bottom Bar */}
-        <div className="pt-6 border-t border-[#2C2B27] flex items-center justify-between font-mono text-[11px] text-[#8E8B83]">
+        <div className="pt-6 border-t border-[#2C2B27] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 font-mono text-[11px] text-[#8E8B83]">
           <p>© 2026 Devashree Vaid</p>
           <p>Ahmedabad, India</p>
         </div>

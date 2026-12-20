@@ -39,7 +39,7 @@ export default function NextProject({ nextProject }: NextProjectProps) {
   return (
     <section
       ref={containerRef}
-      className="py-24 sm:py-32 md:py-40 px-6 sm:px-10 md:px-16 bg-[#141413] text-[#FBFBFA] border-t border-[#2C2B27]"
+      className="py-16 sm:py-32 md:py-40 px-5 sm:px-10 md:px-16 bg-[#141413] text-[#FBFBFA] border-t border-[#2C2B27]"
     >
       <div className="max-w-7xl mx-auto">
         <Link
@@ -60,7 +60,7 @@ export default function NextProject({ nextProject }: NextProjectProps) {
           {/* Major Title Link with Hover Transition */}
           <div className="next-reveal flex flex-col md:flex-row md:items-end justify-between gap-8 py-6">
             <div className="space-y-4 max-w-3xl">
-              <h3 className="font-serif text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-normal text-[#FBFBFA] group-hover:text-[#DDD8CE] transition-colors leading-[1.05]">
+              <h3 className="font-serif text-2xl sm:text-5xl md:text-6xl lg:text-7xl font-normal text-[#FBFBFA] group-hover:text-[#DDD8CE] transition-colors leading-[1.08] sm:leading-[1.05] break-words">
                 {nextProject.title}
               </h3>
               <p className="text-sm sm:text-base text-[#8E8B83] font-sans line-clamp-2 max-w-xl">

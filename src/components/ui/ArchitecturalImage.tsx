@@ -34,7 +34,6 @@ export default function ArchitecturalImage({
   enableLightbox = true,
 }: ArchitecturalImageProps) {
   const [imageError, setImageError] = useState(false);
-  const [isLoaded, setIsLoaded] = useState(false);
   const [lightboxOpen, setLightboxOpen] = useState(false);
 
   // Aspect ratio class mapping
@@ -83,12 +82,8 @@ export default function ArchitecturalImage({
               fill
               sizes="(max-width: 768px) 100vw, (max-width: 1200px) 80vw, 1200px)"
               priority={priority}
-              onLoad={() => setIsLoaded(true)}
               onError={() => setImageError(true)}
-              className={cn(
-                "object-cover object-center transition-all duration-1000 ease-out group-hover:scale-[1.03]",
-                isLoaded ? "opacity-100 filter-none" : "opacity-0 blur-sm"
-              )}
+              className="object-cover object-center transition-transform duration-1000 ease-out group-hover:scale-[1.03]"
             />
             {/* Subtle light vignette */}
             <div className="absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none" />

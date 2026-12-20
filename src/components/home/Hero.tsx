@@ -69,13 +69,13 @@ export default function Hero() {
     <section
       id="home"
       ref={heroRef}
-      className="relative min-h-[92vh] sm:min-h-[96vh] flex flex-col justify-between pt-28 sm:pt-36 md:pt-40 pb-12 sm:pb-16 px-6 sm:px-10 md:px-16 overflow-hidden bg-[#FBFBFA] scroll-mt-28"
+      className="relative min-h-[92vh] sm:min-h-[96vh] flex flex-col justify-between pt-24 sm:pt-36 md:pt-40 pb-10 sm:pb-16 px-5 sm:px-10 md:px-16 overflow-hidden bg-[#FBFBFA] scroll-mt-28"
     >
       {/* Background Architectural Grid Lines */}
       <div className="absolute inset-0 architectural-grid opacity-40 pointer-events-none" />
 
       {/* Main Asymmetric Grid Composition */}
-      <div className="relative z-10 max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center my-auto">
+      <div className="relative z-10 max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-center my-auto">
         {/* Left Typography & Identity Column */}
         <div ref={textContainerRef} className="lg:col-span-7 space-y-8 sm:space-y-10">
           {/* Eyebrow and Status */}
@@ -90,11 +90,11 @@ export default function Hero() {
 
           {/* Main Name & Title */}
           <div className="space-y-3">
-            <h1 className="hero-heading-line font-serif text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-normal text-[#141413] tracking-tight leading-[0.98]">
+            <h1 className="hero-heading-line font-serif text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-normal text-[#141413] tracking-tight leading-[1.02] sm:leading-[0.98]">
               Devashree Vaid
             </h1>
-            <p className="hero-heading-line font-serif italic text-2xl sm:text-3xl md:text-4xl text-[#686660] font-light tracking-normal leading-snug pt-1">
-              Designing spaces with intention, materiality & light.
+            <p className="hero-heading-line font-serif italic text-xl sm:text-3xl md:text-4xl text-[#686660] font-light tracking-normal leading-snug pt-1">
+              Designing spaces with intention, materiality &amp; light.
             </p>
           </div>
 
@@ -137,10 +137,10 @@ export default function Hero() {
         ref={metadataRef}
         className="relative z-10 max-w-7xl mx-auto w-full pt-8 mt-12 border-t border-[#E5E1D7] flex flex-col sm:flex-row items-center justify-between gap-4 font-mono text-xs text-[#8E8B83]"
       >
-        <div className="flex items-center gap-4">
+        <div className="flex flex-wrap items-center justify-center sm:justify-start gap-x-3 gap-y-1 text-center">
           <span className="text-[#686660] font-medium">B.DES 2021—2025</span>
           <span>•</span>
-          <span>AUTOCAD / SKETCHUP / ENSCAPE</span>
+          <span>AUTOCAD / SKETCHUP / VECTORWORKS</span>
         </div>
 
         <a

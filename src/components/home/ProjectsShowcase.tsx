@@ -113,7 +113,7 @@ export default function ProjectsShowcase() {
                         href={`/projects/${project.slug}`}
                         className="inline-block group-hover:text-[#857B6E] transition-colors"
                       >
-                        <h3 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-normal text-[#141413] tracking-tight leading-[1.08]">
+                        <h3 className="font-serif text-2xl sm:text-4xl lg:text-5xl font-normal text-[#141413] tracking-tight leading-[1.1] sm:leading-[1.08] break-words">
                           {project.title}
                         </h3>
                       </Link>

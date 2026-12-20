@@ -34,7 +34,7 @@ export default function AboutPreview() {
     <section
       id="about"
       ref={containerRef}
-      className="py-20 sm:py-28 md:py-36 px-6 sm:px-10 md:px-16 bg-[#F5F3EC] border-y border-[#E5E1D7] scroll-mt-28"
+      className="py-16 sm:py-28 md:py-36 px-5 sm:px-10 md:px-16 bg-[#F5F3EC] border-y border-[#E5E1D7] scroll-mt-28"
     >
       <div className="max-w-7xl mx-auto space-y-8 sm:space-y-12">
         {/* Top Intro Area: 2-Column Grid */}
@@ -90,7 +90,7 @@ export default function AboutPreview() {
 
           {/* Right Column: Anchored Education & Experience Card */}
           <div className="lg:col-span-5 about-reveal">
-            <div className="bg-[#FBFBFA] border border-[#E5E1D7] rounded-xl p-8 sm:p-10 space-y-6 shadow-xs">
+            <div className="bg-[#FBFBFA] border border-[#E5E1D7] rounded-xl p-6 sm:p-10 space-y-6 shadow-xs">
               <div className="flex items-center justify-between border-b border-[#E5E1D7] pb-3 font-mono text-xs text-[#8E8B83] tracking-widest uppercase">
                 <span>EDUCATION &amp; EXPERIENCE</span>
                 <span>BACKGROUND</span>

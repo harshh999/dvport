@@ -60,10 +60,10 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
   };
 
   return (
-    <main className="pt-28 sm:pt-36 pb-24 sm:pb-36 bg-[#FBFBFA]">
-      <div className="max-w-7xl mx-auto px-6 sm:px-10 md:px-16 space-y-10 sm:space-y-14">
+    <main className="pt-24 sm:pt-36 pb-20 sm:pb-36 bg-[#FBFBFA]">
+      <div className="max-w-7xl mx-auto px-5 sm:px-10 md:px-16 space-y-8 sm:space-y-14">
         {/* Top Header: Breadcrumb & Number */}
-        <div className="flex items-center justify-between border-b border-[#E5E1D7] pb-4 font-mono text-xs text-[#8E8B83] uppercase">
+        <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[#E5E1D7] pb-4 font-mono text-xs text-[#8E8B83] uppercase">
           <Link
             href="/projects"
             className="group inline-flex items-center gap-2 text-[#141413] hover:text-[#857B6E] transition-colors"
@@ -84,7 +84,7 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
             <span>{project.year}</span>
           </div>
 
-          <h1 className="font-serif text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-normal text-[#141413] tracking-tight leading-[1.08] text-balance">
+          <h1 className="font-serif text-2xl sm:text-4xl md:text-5xl lg:text-6xl font-normal text-[#141413] tracking-tight leading-[1.1] sm:leading-[1.08] break-words">
             {project.title}
           </h1>
         </div>
